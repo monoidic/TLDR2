@@ -226,6 +226,7 @@ accountant.	0	IN	NS	c.nic.accountant.
 accountant.	0	IN	NS	ns1.dns.nic.accountant.
 accountant.	0	IN	NS	ns2.dns.nic.accountant.
 accountant.	0	IN	NS	ns3.dns.nic.accountant.
+accountant.	0	IN	DS	99 13 2 ffb96f84f820d9d6e4fbf2378286cfb280e3c55052bb71a5655056bf684186b7
 accountant.	0	IN	DS	59392 8 2 d07b6b81becef22a22bf731c3eb8932cb97414e494675ef8c7771d4b768ab6f5
 a.nic.accountant.	0	IN	A	37.209.192.10
 a.nic.accountant.	0	IN	AAAA	2001:dcd:1::10
@@ -1604,6 +1605,7 @@ baseball.	0	IN	NS	ns1.dns.nic.baseball.
 baseball.	0	IN	NS	ns2.dns.nic.baseball.
 baseball.	0	IN	NS	ns3.dns.nic.baseball.
 baseball.	0	IN	DS	11122 8 2 440e52af38c50a3e6eddd224aa4c2ddb50a3b6313ebd36baaace8ff520d03a07
+baseball.	0	IN	DS	45407 13 2 ca1691d2cc91b3b0ab2166bfd47ec4cbbbe156c7ffd40841d2a775ae2f0243b2
 a.nic.baseball.	0	IN	A	37.209.192.10
 a.nic.baseball.	0	IN	AAAA	2001:dcd:1::10
 b.nic.baseball.	0	IN	A	37.209.194.10
@@ -1962,6 +1964,7 @@ bid.	0	IN	NS	c.nic.bid.
 bid.	0	IN	NS	ns1.dns.nic.bid.
 bid.	0	IN	NS	ns2.dns.nic.bid.
 bid.	0	IN	NS	ns3.dns.nic.bid.
+bid.	0	IN	DS	8021 13 2 116cff4341a26dfbb5ead737a904351d0dbcafc17f377b158b8ed5ab4d294195
 bid.	0	IN	DS	64954 8 2 72f2c783cc339208a8dfe0411272ce3a327c4610b3fd6dd67b6e4c5b27b868bb
 a.nic.bid.	0	IN	A	37.209.192.10
 a.nic.bid.	0	IN	AAAA	2001:dcd:1::10
@@ -12509,7 +12512,7 @@ ntt.	0	IN	NS	tld1.nic.ntt.
 ntt.	0	IN	NS	tld2.nic.ntt.
 ntt.	0	IN	NS	tld3.nic.ntt.
 ntt.	0	IN	NS	tld5.nic.ntt.
-ntt.	0	IN	DS	25342 8 2 ea2c4b6b2ba73249c5827c4c5058c61f90337bd0ae315021f26bcee9e132f5d4
+ntt.	0	IN	DS	16642 8 2 56fa947afd56a5f7bbd0d7a810d6f5caf81c3abe7dc0f9b3a2f06a512f47ecff
 tld1.nic.ntt.	0	IN	A	103.47.2.2
 tld1.nic.ntt.	0	IN	AAAA	2001:dda::2
 tld2.nic.ntt.	0	IN	A	117.104.133.17
@@ -13663,6 +13666,7 @@ post.	0	IN	NS	v0n2.nic.post.
 post.	0	IN	NS	v0n3.nic.post.
 post.	0	IN	NS	v2n0.nic.post.
 post.	0	IN	NS	v2n1.nic.post.
+post.	0	IN	DS	14545 8 2 8358c342b8d702addb46c3917c5040f2514381ecdf5413ce54f51b4ca3309015
 post.	0	IN	DS	35725 8 2 5b8265dc3f1952980ab5369253c4a4ed9d674d91b8c39360b22a7deaef168fe0
 v0n0.nic.post.	0	IN	A	65.22.0.1
 v0n0.nic.post.	0	IN	AAAA	2a01:8840::1
@@ -14837,7 +14841,7 @@ sakura.	0	IN	NS	tld1.nic.sakura.
 sakura.	0	IN	NS	tld2.nic.sakura.
 sakura.	0	IN	NS	tld3.nic.sakura.
 sakura.	0	IN	NS	tld5.nic.sakura.
-sakura.	0	IN	DS	52330 8 2 1ec9c8bb9dec28f30de9520fac9478b2dc3be4b6e12bc7c5469ac3e0e3fd63cb
+sakura.	0	IN	DS	33247 8 2 20abe484b7bfd42ce1ec17801a775c77c10d2573ba49724fa75852aa5e68850e
 tld1.nic.sakura.	0	IN	A	103.47.2.3
 tld1.nic.sakura.	0	IN	AAAA	2001:dda::3
 tld2.nic.sakura.	0	IN	A	117.104.133.18
