@@ -2986,6 +2986,8 @@ f.0.0.0.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns5.he.net.
 6.1.2.0.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns3.he.net.
 6.1.2.0.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns4.he.net.
 6.1.2.0.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns5.he.net.
+1.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	zagreb.provider.international.
+1.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	bucharest.provider.international.
 4.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	pns71.cloudns.net.
 4.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	pns72.cloudns.com.
 4.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	pns73.cloudns.net.
@@ -3019,14 +3021,8 @@ c.0.1.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	mustafa.ns.cloudflare.com.
 3.2.1.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns.as205079.net.
 9.2.1.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	zod.ns.cloudflare.com.
 9.2.1.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	adrian.ns.cloudflare.com.
-7.2.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	desi.ns.cloudflare.com.
-7.2.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	drew.ns.cloudflare.com.
-a.f.2.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns1.gcorelabs.net.
-a.f.2.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns2.gcdn.services.
-c.f.2.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns1.gcorelabs.net.
-c.f.2.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns2.gcdn.services.
-e.f.2.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns1.gcorelabs.net.
-e.f.2.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns2.gcdn.services.
+e.2.1.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	zagreb.provider.international.
+e.2.1.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	bucharest.provider.international.
 0.4.c.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns1.massars.net.
 0.4.c.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns2.massars.net.
 0.4.c.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns3.massars.net.
@@ -7983,6 +7979,30 @@ a.2.4.a.0.c.f.7.3.1.a.2.ip6.arpa.	0	IN	DS	9469 13 2 97ec2f6f827c555cade1b0b90b7e
 7.0.0.0.4.2.8.3.1.a.2.ip6.arpa.	0	IN	NS	ns2.servernet.net.
 0.2.0.0.4.2.8.3.1.a.2.ip6.arpa.	0	IN	NS	ns1.servernet.net.
 0.2.0.0.4.2.8.3.1.a.2.ip6.arpa.	0	IN	NS	ns2.servernet.net.
+0.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns01.clnw.global.
+0.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns02.clnw.global.
+0.c.6.8.3.1.a.2.ip6.arpa.	0	IN	DS	37906 13 2 fdd6d1674ce772a9e31805f69802682864d0bdf50d9490feeb28d2d445e8c9cd
+1.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns01.clnw.global.
+1.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns02.clnw.global.
+1.c.6.8.3.1.a.2.ip6.arpa.	0	IN	DS	56387 13 2 c736c128cde2750f63d66095313c67e29c1de9f8ab06bf0993c5346e41de2e0b
+2.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns01.clnw.global.
+2.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns02.clnw.global.
+2.c.6.8.3.1.a.2.ip6.arpa.	0	IN	DS	29752 13 2 7c7519e2cda58a94e2119688987b73fb3c6b1322de4116eb31ca923b81897b26
+3.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns01.clnw.global.
+3.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns02.clnw.global.
+3.c.6.8.3.1.a.2.ip6.arpa.	0	IN	DS	17943 13 2 52b644f2cd679a145b14c9d880708a95181cb14ff5f096589704a4e725af55a3
+4.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns01.clnw.global.
+4.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns02.clnw.global.
+4.c.6.8.3.1.a.2.ip6.arpa.	0	IN	DS	34205 13 2 bbdc5f7d8eeb91edba1602bae42f389146d299d961a1d8aae119c58be50e2552
+5.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns01.clnw.global.
+5.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns02.clnw.global.
+5.c.6.8.3.1.a.2.ip6.arpa.	0	IN	DS	6928 13 2 b4a8691521cc96ecd1799e1d6802781b6e2cfc2b6fe0bf0d0ade06ab2831825b
+6.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns01.clnw.global.
+6.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns02.clnw.global.
+6.c.6.8.3.1.a.2.ip6.arpa.	0	IN	DS	32171 13 2 e34f986c5b7ba33ed281769251b81dc8503d976c129617a160a33137ed40bab5
+7.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns01.clnw.global.
+7.c.6.8.3.1.a.2.ip6.arpa.	0	IN	NS	dns02.clnw.global.
+7.c.6.8.3.1.a.2.ip6.arpa.	0	IN	DS	50721 13 2 d719493788a687711ba8de691e1d763954ffb9c8c4bf9b46870f64258dbe097b
 0.0.8.8.3.1.a.2.ip6.arpa.	0	IN	NS	ns-pl.wnet.pro.
 0.0.8.8.3.1.a.2.ip6.arpa.	0	IN	NS	ns-ua.wnet.pro.
 0.0.8.8.3.1.a.2.ip6.arpa.	0	IN	NS	ns-us.wnet.pro.
@@ -8562,6 +8582,8 @@ f.1.7.8.4.b.3.1.a.2.ip6.arpa.	0	IN	DS	2371 13 2 8695bd39d856cf828d5c1bfccd2ec5af
 6.0.8.c.3.1.a.2.ip6.arpa.	0	IN	NS	ns2.virtueon.org.
 7.0.8.c.3.1.a.2.ip6.arpa.	0	IN	NS	ns1.virtueon.org.
 7.0.8.c.3.1.a.2.ip6.arpa.	0	IN	NS	ns2.virtueon.org.
+1.c.8.c.3.1.a.2.ip6.arpa.	0	IN	NS	ns1.tmw.global.
+1.c.8.c.3.1.a.2.ip6.arpa.	0	IN	NS	ns2.tmw.global.
 0.4.c.8.c.3.1.a.2.ip6.arpa.	0	IN	NS	ns1.gcorelabs.net.
 0.4.c.8.c.3.1.a.2.ip6.arpa.	0	IN	NS	ns2.gcdn.services.
 1.2.4.c.8.c.3.1.a.2.ip6.arpa.	0	IN	NS	ns1.as197806.net.

@@ -2207,6 +2207,8 @@ f.f.f.1.0.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
 3.3.0.0.4.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
 8.4.0.0.4.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.i3d.net.
 8.4.0.0.4.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
+9.4.0.0.4.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.i3d.net.
+9.4.0.0.4.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
 6.9.0.0.4.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.i3d.net.
 6.9.0.0.4.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
 5.0.1.0.4.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.i3d.net.
@@ -5383,6 +5385,10 @@ c.0.0.0.0.6.1.7.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.elcat.kg.
 3.8.c.7.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.worldstream.com.
 3.8.c.7.0.0.a.2.ip6.arpa.	0	IN	NS	ns3.worldstream.net.
 3.8.c.7.0.0.a.2.ip6.arpa.	0	IN	DS	47601 13 2 5bdb2e80cf3a807a97c61d7efafb04d839ba70e82743e393a0a119f7ce842819
+5.8.c.7.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.worldstream.nl.
+5.8.c.7.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.worldstream.com.
+5.8.c.7.0.0.a.2.ip6.arpa.	0	IN	NS	ns3.worldstream.net.
+5.8.c.7.0.0.a.2.ip6.arpa.	0	IN	DS	50136 13 2 c13f9e1ca22c105916e3e2f59263775ab5c1b23c87cb057607792dab99172f3b
 0.a.c.7.0.0.a.2.ip6.arpa.	0	IN	NS	zns1.twt.it.
 0.a.c.7.0.0.a.2.ip6.arpa.	0	IN	NS	zns2.twt.it.
 0.0.d.7.0.0.a.2.ip6.arpa.	0	IN	NS	ns0.untc.net.
@@ -98796,12 +98802,16 @@ d.b.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	jose.ns.cloudflare.com.
 d.b.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	khloe.ns.cloudflare.com.
 3.c.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	maya.ns.cloudflare.com.
 3.c.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	micah.ns.cloudflare.com.
+5.c.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns2.rcnws.com.
+5.c.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns125.rcnws.com.
 b.c.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns1.afraid.org.
 b.c.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns2.afraid.org.
 b.c.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns3.afraid.org.
 b.c.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns4.afraid.org.
 4.1.c.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns1.espagra.hu.
 4.1.c.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns2.espagra.hu.
+8.1.d.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns.puzzlekraken.com.
+8.1.d.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	sns.puzzlekraken.com.
 1.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns1.rackforest.hu.
 1.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	sns1.rackforest.hu.
 2.2.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns1.whizhubs.eu.
@@ -104247,6 +104257,18 @@ f.f.f.f.0.7.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns5.he.net.
 1.0.3.0.3.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns2.worldstream.com.
 1.0.3.0.3.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns3.worldstream.net.
 1.0.3.0.3.b.0.2.2.0.a.2.ip6.arpa.	0	IN	DS	11772 13 2 3f17df49a2dd64291ace1893d7def246e3e74ae9738e04d3084ea5251ef967d2
+1.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns1.worldstream.nl.
+1.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns2.worldstream.com.
+1.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns3.worldstream.net.
+1.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	DS	64265 13 2 71f4c121daf2b78a2dd04d8a2808db3bd7a264a425c60a1624645c12aab305d3
+2.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns1.worldstream.nl.
+2.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns2.worldstream.com.
+2.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns3.worldstream.net.
+2.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	DS	50927 13 2 7b616473be79b8fc6cfeae7b6bfc55074b120ff036fa73e5fd633ae4dacca5f3
+3.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns1.worldstream.nl.
+3.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns2.worldstream.com.
+3.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns3.worldstream.net.
+3.0.5.b.0.2.2.0.a.2.ip6.arpa.	0	IN	DS	64741 13 2 791a3f126b038a743ca49c91b9e66ee13c3ff6ff7ac7211c2770823565ce89d1
 8.c.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns1.optical.no.
 8.c.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	srv.vert.no.
 8.d.0.2.2.0.a.2.ip6.arpa.	0	IN	NS	ns1.he.net.
@@ -107693,8 +107715,8 @@ f.f.f.0.7.0.b.7.2.0.a.2.ip6.arpa.	0	IN	NS	ns-1835.awsdns-37.co.uk.
 0.8.d.7.2.0.a.2.ip6.arpa.	0	IN	NS	ns2.turkcell.com.tr.
 0.c.d.7.2.0.a.2.ip6.arpa.	0	IN	NS	ns1.usz.ch.
 0.c.d.7.2.0.a.2.ip6.arpa.	0	IN	NS	ns2.usz.ch.
-0.0.e.7.2.0.a.2.ip6.arpa.	0	IN	NS	reverse1.84grams.net.
-0.0.e.7.2.0.a.2.ip6.arpa.	0	IN	NS	reverse2.84grams.net.
+0.0.e.7.2.0.a.2.ip6.arpa.	0	IN	NS	ns1.84gra.ms.
+0.0.e.7.2.0.a.2.ip6.arpa.	0	IN	NS	ns2.84gra.ms.
 1.0.e.7.2.0.a.2.ip6.arpa.	0	IN	NS	reverse1.84grams.net.
 1.0.e.7.2.0.a.2.ip6.arpa.	0	IN	NS	reverse2.84grams.net.
 2.0.e.7.2.0.a.2.ip6.arpa.	0	IN	NS	reverse1.84grams.net.
@@ -123937,6 +123959,8 @@ f.f.f.f.0.0.2.5.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.firstbytedns.net.
 8.1.0.8.1.0.2.5.4.0.a.2.ip6.arpa.	0	IN	NS	ns1.firstbytedns.net.
 8.1.0.8.1.0.2.5.4.0.a.2.ip6.arpa.	0	IN	NS	ns2.firstbytedns.net.
 8.1.0.8.1.0.2.5.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.firstbytedns.net.
+0.0.0.0.2.0.2.5.4.0.a.2.ip6.arpa.	0	IN	NS	pdns1.ntxtech.net.
+0.0.0.0.2.0.2.5.4.0.a.2.ip6.arpa.	0	IN	NS	pdns2.ntxtech.net.
 0.0.0.0.4.0.2.5.4.0.a.2.ip6.arpa.	0	IN	NS	ns1.urdn.com.ua.
 0.0.0.0.4.0.2.5.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.urdn.com.ua.
 1.0.1.0.0.c.2.5.4.0.a.2.ip6.arpa.	0	IN	NS	rdns1.as60404.net.
@@ -131345,6 +131369,9 @@ f.f.1.0.4.0.7.2.6.0.a.2.ip6.arpa.	0	IN	NS	ns2.thebiasonline.com.
 f.f.f.3.0.8.c.2.6.0.a.2.ip6.arpa.	0	IN	NS	ns1.as203062.net.
 f.f.f.3.0.8.c.2.6.0.a.2.ip6.arpa.	0	IN	NS	ns2.as203062.net.
 f.f.f.3.0.8.c.2.6.0.a.2.ip6.arpa.	0	IN	NS	ns3.as203062.net.
+0.0.2.8.c.2.6.0.a.2.ip6.arpa.	0	IN	NS	ns1.as203062.net.
+0.0.2.8.c.2.6.0.a.2.ip6.arpa.	0	IN	NS	ns2.as203062.net.
+0.0.2.8.c.2.6.0.a.2.ip6.arpa.	0	IN	NS	ns3.as203062.net.
 0.c.e.2.6.0.a.2.ip6.arpa.	0	IN	NS	nsauth.zxcs.be.
 0.c.e.2.6.0.a.2.ip6.arpa.	0	IN	NS	nsauth.zxcs.eu.
 0.c.e.2.6.0.a.2.ip6.arpa.	0	IN	NS	nsauth.zxcs.nl.
@@ -140954,6 +140981,14 @@ f.0.0.1.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver04.eu.
 2.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver02.eu.
 2.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver03.eu.
 2.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver04.eu.
+3.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver01.eu.
+3.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver02.eu.
+3.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver03.eu.
+3.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver04.eu.
+4.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver01.eu.
+4.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver02.eu.
+4.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver03.eu.
+4.0.2.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver04.eu.
 0.3.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver01.eu.
 0.3.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver02.eu.
 0.0.1.3.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	tom.dnsrelay.network.
@@ -146708,6 +146743,14 @@ a.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	ns4.he.net.
 a.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	ns5.he.net.
 e.1.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	corey.ns.cloudflare.com.
 e.1.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	kallie.ns.cloudflare.com.
+8.3.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	andy.ns.cloudflare.com.
+8.3.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	raquel.ns.cloudflare.com.
+9.3.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	andy.ns.cloudflare.com.
+9.3.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	raquel.ns.cloudflare.com.
+a.3.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	andy.ns.cloudflare.com.
+a.3.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	raquel.ns.cloudflare.com.
+b.3.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	andy.ns.cloudflare.com.
+b.3.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	raquel.ns.cloudflare.com.
 3.4.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	ns1.proxy-arp.network.
 3.4.b.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	ns2.proxy-arp.network.
 0.0.c.0.7.0.e.4.b.0.a.2.ip6.arpa.	0	IN	NS	ns1.dispaisy.systems.
@@ -150173,6 +150216,8 @@ f.f.7.0.7.5.c.0.a.2.ip6.arpa.	0	IN	NS	cecelia.ns.cloudflare.com.
 1.0.0.0.1.0.0.0.0.c.c.5.c.0.a.2.ip6.arpa.	0	IN	NS	rdns2.hosttoname.com.
 0.0.0.0.0.0.d.5.c.0.a.2.ip6.arpa.	0	IN	NS	pdns1.1st-server.net.
 0.0.0.0.0.0.d.5.c.0.a.2.ip6.arpa.	0	IN	NS	pdns2.1st-server.net.
+1.0.0.1.0.0.d.5.c.0.a.2.ip6.arpa.	0	IN	NS	pdns1.ntxtech.net.
+1.0.0.1.0.0.d.5.c.0.a.2.ip6.arpa.	0	IN	NS	pdns2.ntxtech.net.
 1.0.0.2.0.0.d.5.c.0.a.2.ip6.arpa.	0	IN	NS	pdns1.i-rdns.net.
 1.0.0.2.0.0.d.5.c.0.a.2.ip6.arpa.	0	IN	NS	pdns2.i-rdns.net.
 2.0.0.2.0.0.d.5.c.0.a.2.ip6.arpa.	0	IN	NS	pdns1.i-rdns.net.
@@ -151692,9 +151737,6 @@ e.1.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	NS	ns4.medal.museum.
 2.2.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	NS	ns01.dns2go.be.
 2.2.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	NS	ns01.dns2go.fr.
 2.2.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	NS	ns01.dns2go.nl.
-0.4.2.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	NS	ns1.badbit.it.
-0.4.2.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	NS	ns2.badbit.it.
-0.4.2.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	DS	12549 13 2 e1f54c702766ccccc27597bae1e5df4936b52043ed108047ae9a3998b244fbbe
 5.2.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	NS	ns1.vipit.be.
 5.2.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	NS	ns2.vipit.be.
 5.2.0.1.4.6.b.c.0.a.2.ip6.arpa.	0	IN	NS	ns3.vipit.be.
@@ -155728,6 +155770,10 @@ b.0.4.9.e.d.0.a.2.ip6.arpa.	0	IN	NS	dns2.begasoft.net.
 7.c.8.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns1.w-co.com.
 7.c.8.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns2.w-co.com.
 7.c.8.f.d.0.a.2.ip6.arpa.	0	IN	DS	42520 8 2 d83d4a193537f4f25cca3e0dd34fb6e32a7436257ff20e57e1d9a11067dc7d3d
+2.0.0.0.0.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns1.wckd.io.
+2.0.0.0.0.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns2.wckd.io.
+2.0.0.0.0.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns3.wckd.io.
+2.0.0.0.0.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns4.wckd.io.
 0.0.0.0.2.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns-176.awsdns-22.com.
 0.0.0.0.2.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns-814.awsdns-37.net.
 0.0.0.0.2.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns-1282.awsdns-32.org.
@@ -156413,6 +156459,8 @@ f.f.5.0.0.4.e.0.a.2.ip6.arpa.	0	IN	NS	trevor.ns.cloudflare.com.
 6.0.0.4.e.0.a.2.ip6.arpa.	0	IN	NS	ns3.serverhino.com.
 4.0.7.0.0.4.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.ehill-media.de.
 4.0.7.0.0.4.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.ehill-media.de.
+e.d.7.0.0.4.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.ehill-media.de.
+e.d.7.0.0.4.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.ehill-media.de.
 e.f.f.f.7.0.0.4.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.network-ouiheberg.eu.
 e.f.f.f.7.0.0.4.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.network-ouiheberg.eu.
 1.0.0.0.0.c.0.4.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.isplevel.name.
@@ -160338,41 +160386,57 @@ b.0.0.0.3.0.6.f.e.0.a.2.ip6.arpa.	0	IN	NS	penny.ns.cloudflare.com.
 0.0.1.0.4.0.6.f.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.eurograndtour.com.
 0.0.0.8.6.f.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.eternalnet.ch.
 0.0.0.8.6.f.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.eternalnet.ch.
+0.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns1.dr-dns.be.
+0.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns2.dr-dns.eu.
 0.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns3.dr-dns.nl.
 0.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns4.dr-dns.pro.
 0.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns5.dr-dns.be.
 0.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns6.dr-dns.eu.
 0.8.7.f.e.0.a.2.ip6.arpa.	0	IN	DS	60108 13 2 5974e560ba942c3161dc6d327d0e8fb36f7d7c4521a042205573aa364370555b
+1.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns1.dr-dns.be.
+1.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns2.dr-dns.eu.
 1.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns3.dr-dns.nl.
 1.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns4.dr-dns.pro.
 1.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns5.dr-dns.be.
 1.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns6.dr-dns.eu.
 1.8.7.f.e.0.a.2.ip6.arpa.	0	IN	DS	48159 13 2 ce54ca52d76bc5ac8ad3aab0742beb23c6b41ccbda9d48433ae36666b648df4a
+2.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns1.dr-dns.be.
+2.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns2.dr-dns.eu.
 2.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns3.dr-dns.nl.
 2.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns4.dr-dns.pro.
 2.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns5.dr-dns.be.
 2.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns6.dr-dns.eu.
 2.8.7.f.e.0.a.2.ip6.arpa.	0	IN	DS	39963 13 2 5af8ca8755ffed9869e8b44b09644ff5610efc8d9018ed4369d39fe69f8798c3
+3.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns1.dr-dns.be.
+3.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns2.dr-dns.eu.
 3.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns3.dr-dns.nl.
 3.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns4.dr-dns.pro.
 3.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns5.dr-dns.be.
 3.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns6.dr-dns.eu.
 3.8.7.f.e.0.a.2.ip6.arpa.	0	IN	DS	49576 13 2 c2b3c7c078b5f0fe8d32726fd8d9af23fc7f9a914f912269261c9f10e84da771
+4.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns1.dr-dns.be.
+4.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns2.dr-dns.eu.
 4.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns3.dr-dns.nl.
 4.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns4.dr-dns.pro.
 4.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns5.dr-dns.be.
 4.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns6.dr-dns.eu.
 4.8.7.f.e.0.a.2.ip6.arpa.	0	IN	DS	18532 13 2 ff93e10faf66863a6aecfbfd18500f433b6f70f5e5a58f62a344b1b8e9b01df5
+5.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns1.dr-dns.be.
+5.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns2.dr-dns.eu.
 5.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns3.dr-dns.nl.
 5.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns4.dr-dns.pro.
 5.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns5.dr-dns.be.
 5.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns6.dr-dns.eu.
 5.8.7.f.e.0.a.2.ip6.arpa.	0	IN	DS	60542 13 2 327ed9dd11345ad3645d04671ca966606d27ac4677420ca0426fb8f8da0ba816
+6.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns1.dr-dns.be.
+6.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns2.dr-dns.eu.
 6.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns3.dr-dns.nl.
 6.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns4.dr-dns.pro.
 6.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns5.dr-dns.be.
 6.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns6.dr-dns.eu.
 6.8.7.f.e.0.a.2.ip6.arpa.	0	IN	DS	54011 13 2 8f3f91d273ef1bfea6bfb8cc4c76b7150e393d0c6c7c5bd6aa3d43d0266d2383
+7.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns1.dr-dns.be.
+7.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns2.dr-dns.eu.
 7.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns3.dr-dns.nl.
 7.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns4.dr-dns.pro.
 7.8.7.f.e.0.a.2.ip6.arpa.	0	IN	NS	dns5.dr-dns.be.
