@@ -476,6 +476,7 @@ aig.	0	IN	NS	c.nic.aig.
 aig.	0	IN	NS	ns1.dns.nic.aig.
 aig.	0	IN	NS	ns2.dns.nic.aig.
 aig.	0	IN	NS	ns3.dns.nic.aig.
+aig.	0	IN	DS	4390 13 2 32f53976d7b99840c0ddb24d5478a60fd7889bce778dd6b0409d83128d0a973c
 aig.	0	IN	DS	15685 8 2 572786514068659a43816cef2d3774db47dec4783a3133f6bd7d63d0a37dcca1
 a.nic.aig.	0	IN	A	37.209.192.9
 a.nic.aig.	0	IN	AAAA	2001:dcd:1::9
@@ -4256,6 +4257,7 @@ coop.	0	IN	DS	39183 13 2 fd71e26868bf7f277dfa0800aa6f51e12e00c8b61841b35daae12cd
 corsica.	0	IN	NS	d.nic.fr.
 corsica.	0	IN	NS	f.ext.nic.fr.
 corsica.	0	IN	NS	g.ext.nic.fr.
+corsica.	0	IN	DS	10165 13 2 46c33f6b228f0f2421f1bced42c10d53a0fa1b07701913b8a5fa38061b698c08
 corsica.	0	IN	DS	21857 13 2 238b2bc116369bacaf90b7cc71b61a9765aba03f6855db89cef0788193d99e20
 country.	0	IN	NS	ns01.trs-dns.com.
 country.	0	IN	NS	ns01.trs-dns.net.
@@ -15078,7 +15080,6 @@ sbi.	0	IN	NS	a0.nic.sbi.
 sbi.	0	IN	NS	a2.nic.sbi.
 sbi.	0	IN	NS	b0.nic.sbi.
 sbi.	0	IN	NS	c0.nic.sbi.
-sbi.	0	IN	DS	31606 8 2 70193b642aefe13270d7ff55a3fd26bcb1c6cdf4d43b04f694509de430381f4b
 sbi.	0	IN	DS	38849 8 2 ba2def20e8f8b4a7437433498bb8c6cc7c7cbc0d19cd0cb01256df180db683f2
 a0.nic.sbi.	0	IN	A	65.22.176.9
 a0.nic.sbi.	0	IN	AAAA	2a01:8840:aa::9
@@ -16168,7 +16169,6 @@ statebank.	0	IN	NS	a2.nic.statebank.
 statebank.	0	IN	NS	b0.nic.statebank.
 statebank.	0	IN	NS	c0.nic.statebank.
 statebank.	0	IN	DS	45 8 2 f4fffabeb8d5e65a4bbddc454297e3d2efc4b0a1172b859a11048ec939893618
-statebank.	0	IN	DS	6556 8 2 cef021e759c80743ac2b871f39db1aac7bfb542244b74ebd5c98776f5d4d844a
 a0.nic.statebank.	0	IN	A	65.22.176.1
 a0.nic.statebank.	0	IN	AAAA	2a01:8840:aa::1
 a2.nic.statebank.	0	IN	A	65.22.179.1
@@ -18585,7 +18585,6 @@ weber.	0	IN	NS	v0n3.nic.weber.
 weber.	0	IN	NS	v2n0.nic.weber.
 weber.	0	IN	NS	v2n1.nic.weber.
 weber.	0	IN	DS	43102 8 2 8871e7fc88cbeb02c0563d23869492a92ee30834b2311a11b9221fe16f6a2b7b
-weber.	0	IN	DS	55549 8 2 fdd1f975d9e59017788b52570119039ed3d99efb0984cd966702a7af0a1eaee5
 v0n0.nic.weber.	0	IN	A	65.22.108.21
 v0n0.nic.weber.	0	IN	AAAA	2a01:8840:6a::21
 v0n1.nic.weber.	0	IN	A	65.22.109.21
