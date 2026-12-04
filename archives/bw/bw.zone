@@ -4,7 +4,7 @@ bw.	0	IN	NS	ns-bw.afrinic.net.
 bw.	0	IN	NS	master.btc.net.bw.
 bw.	0	IN	DNSKEY	256 3 13 3pwG2mxfPCQ/9gz9sAaVrWRTzqX/a74h0QWhu1gT8BiVq5OIhL2hGRuTrUCAuv5hFt68+GtsqtzklSyyOAdlXg== ;{id = 65516 (zsk), size = 256b}
 bw.	0	IN	DNSKEY	257 3 13 ZyV13l2yVxCeDGcnzFmE8AJjgzuJ6At1xtpBmNNzdFeDwVIzkgAhBEI3oa2oXfTP1B5H0gDtkbZj8u2otuvbQA== ;{id = 62453 (ksk), size = 256b}
-bw.	0	IN	NSEC3PARAM	1 0 0 223642176277351d 
+bw.	0	IN	NSEC3PARAM	1 0 0 d186d58bdaed4c8d 
 bw.	0	IN	CDS	62453 13 2 1b7c41a7c6f3b9cd7419cb595c52f2600f3eb68dce41829ad3bc596ea2250281
 bw.	0	IN	CDNSKEY	257 3 13 ZyV13l2yVxCeDGcnzFmE8AJjgzuJ6At1xtpBmNNzdFeDwVIzkgAhBEI3oa2oXfTP1B5H0gDtkbZj8u2otuvbQA==
 a.bw.	0	IN	NS	ns1.dreamhost.com.
@@ -3932,8 +3932,8 @@ azbok.co.bw.	0	IN	NS	ns1.cp-ht-6.webhostbox.net.
 azbok.co.bw.	0	IN	NS	ns2.cp-ht-6.webhostbox.net.
 azzurro.co.bw.	0	IN	NS	ns1.paratustelco.co.bw.
 azzurro.co.bw.	0	IN	NS	ns2.paratustelco.co.bw.
-baa.co.bw.	0	IN	NS	ns1.cp-43.webhostbox.net.
-baa.co.bw.	0	IN	NS	ns2.cp-43.webhostbox.net.
+baa.co.bw.	0	IN	NS	gigi.ns.cloudflare.com.
+baa.co.bw.	0	IN	NS	bowen.ns.cloudflare.com.
 baagi.co.bw.	0	IN	NS	ns1.md-83.webhostbox.net.
 baagi.co.bw.	0	IN	NS	ns2.md-83.webhostbox.net.
 baakanya.co.bw.	0	IN	NS	huxley.ns.cloudflare.com.
@@ -5799,8 +5799,8 @@ bonjour-estates.co.bw.	0	IN	NS	ns2.serverhostgroup.com.
 bonjour-estates.co.bw.	0	IN	NS	ns3.serverhostgroup.com.
 bonnohousing.co.bw.	0	IN	NS	mona.ns.cloudflare.com.
 bonnohousing.co.bw.	0	IN	NS	kayden.ns.cloudflare.com.
-bonnointeriors.co.bw.	0	IN	NS	cns4003.webhostbox.net.
-bonnointeriors.co.bw.	0	IN	NS	cns4004.webhostbox.net.
+bonnointeriors.co.bw.	0	IN	NS	dns1.namecheaphosting.com.
+bonnointeriors.co.bw.	0	IN	NS	dns2.namecheaphosting.com.
 bonnorealty.co.bw.	0	IN	NS	dns1.divineconcepts.net.bw.
 bonnorealty.co.bw.	0	IN	NS	dns2.divineconcepts.net.bw.
 bonnykhums.co.bw.	0	IN	NS	ns1.md-98.webhostbox.net.
@@ -6111,6 +6111,8 @@ botswanabeef.co.bw.	0	IN	NS	ns8002.hostgator.com.
 botswanabiodiversity.co.bw.	0	IN	NS	ns1.contabo.net.
 botswanabiodiversity.co.bw.	0	IN	NS	ns2.contabo.net.
 botswanabiodiversity.co.bw.	0	IN	NS	ns3.contabo.net.
+botswanaburs.co.bw.	0	IN	NS	ns1.atomhost.africa.
+botswanaburs.co.bw.	0	IN	NS	ns2.atomhost.africa.
 botswanabusinessawards.co.bw.	0	IN	NS	ns1.serverhostgroup.com.
 botswanabusinessawards.co.bw.	0	IN	NS	ns2.serverhostgroup.com.
 botswanabusinessawards.co.bw.	0	IN	NS	ns3.serverhostgroup.com.
@@ -6955,6 +6957,8 @@ businessassist.co.bw.	0	IN	NS	ns1.dottess.cloud.
 businessassist.co.bw.	0	IN	NS	ns2.dottess.cloud.
 businessbotswana.co.bw.	0	IN	NS	ns1.woodmegh.com.
 businessbotswana.co.bw.	0	IN	NS	ns2.woodmegh.com.
+businessbuddie.co.bw.	0	IN	NS	ns1.inmotionhosting.com.
+businessbuddie.co.bw.	0	IN	NS	ns2.inmotionhosting.com.
 businesscourses.co.bw.	0	IN	NS	ns1.dns-h.com.
 businesscourses.co.bw.	0	IN	NS	ns1.host-h.net.
 businesscourses.co.bw.	0	IN	NS	ns2.dns-h.com.
@@ -16559,6 +16563,10 @@ hitowerafrica.co.bw.	0	IN	NS	ns3.serverhostgroup.com.
 hive.co.bw.	0	IN	NS	ns1.serverhostgroup.com.
 hive.co.bw.	0	IN	NS	ns2.serverhostgroup.com.
 hive.co.bw.	0	IN	NS	ns3.serverhostgroup.com.
+hl-designarchitects.co.bw.	0	IN	NS	ns1.mysecurecloudhost.com.
+hl-designarchitects.co.bw.	0	IN	NS	ns2.mysecurecloudhost.com.
+hl-designarchitects.co.bw.	0	IN	NS	ns3.mysecurecloudhost.com.
+hl-designarchitects.co.bw.	0	IN	NS	ns4.mysecurecloudhost.com.
 hlb.co.bw.	0	IN	NS	ns1.mtnbusiness.net.
 hlb.co.bw.	0	IN	NS	ns2.mtnbusiness.net.
 hldesignarchitects.co.bw.	0	IN	NS	ns1.mysecurecloudhost.com.
@@ -20642,6 +20650,8 @@ les-dymo.co.bw.	0	IN	NS	ns2.dreamhost.com.
 les-dymo.co.bw.	0	IN	NS	ns3.dreamhost.com.
 lesaka.co.bw.	0	IN	NS	ns1.md-89.webhostbox.net.
 lesaka.co.bw.	0	IN	NS	ns2.md-89.webhostbox.net.
+lesakacapital.co.bw.	0	IN	NS	ns1.webmart.co.bw.
+lesakacapital.co.bw.	0	IN	NS	ns2.webmart.co.bw.
 lesedi.co.bw.	0	IN	NS	ns1.dns-parking.com.
 lesedi.co.bw.	0	IN	NS	ns2.dns-parking.com.
 lesedi-legends.co.bw.	0	IN	NS	ns1.giow1008.siteground.us.
@@ -26700,8 +26710,8 @@ omachinsuranceagency.co.bw.	0	IN	NS	bwadomains.mars.orderbox-dns.com.
 omachinsuranceagency.co.bw.	0	IN	NS	bwadomains.earth.orderbox-dns.com.
 omachinsuranceagency.co.bw.	0	IN	NS	bwadomains.venus.orderbox-dns.com.
 omachinsuranceagency.co.bw.	0	IN	NS	bwadomains.mercury.orderbox-dns.com.
-omc.co.bw.	0	IN	NS	ns1.md-82.webhostbox.net.
-omc.co.bw.	0	IN	NS	ns2.md-82.webhostbox.net.
+omc.co.bw.	0	IN	NS	sns00017.webhostbox.net.
+omc.co.bw.	0	IN	NS	sns00018.webhostbox.net.
 omd.co.bw.	0	IN	NS	dns1.zebranet.co.bw.
 omd.co.bw.	0	IN	NS	dns2.zebranet.co.bw.
 omega.co.bw.	0	IN	NS	ns1.iob.co.bw.
@@ -32219,6 +32229,10 @@ semberinvestments.co.bw.	0	IN	NS	ns1.sh002.webhostbox.net.
 semberinvestments.co.bw.	0	IN	NS	ns2.sh002.webhostbox.net.
 semegola.co.bw.	0	IN	NS	norman.ns.cloudflare.com.
 semegola.co.bw.	0	IN	NS	jocelyn.ns.cloudflare.com.
+senalift.co.bw.	0	IN	NS	dan1.host-ww.net.
+senalift.co.bw.	0	IN	NS	dan2.host-ww.net.
+senalift.co.bw.	0	IN	NS	dan3.host-ww.net.
+senalift.co.bw.	0	IN	NS	dan4.host-ww.net.
 sendit.co.bw.	0	IN	NS	ns1.vultr.com.
 sendit.co.bw.	0	IN	NS	ns2.vultr.com.
 sendsms.co.bw.	0	IN	NS	ns8001.hostgator.com.
@@ -41731,6 +41745,8 @@ mosaditharitrust.org.bw.	0	IN	NS	ns1.mysecurecloudhost.com.
 mosaditharitrust.org.bw.	0	IN	NS	ns2.mysecurecloudhost.com.
 mosaditharitrust.org.bw.	0	IN	NS	ns3.mysecurecloudhost.com.
 mosaditharitrust.org.bw.	0	IN	NS	ns4.mysecurecloudhost.com.
+mososope.org.bw.	0	IN	NS	cns4003.webhostbox.net.
+mososope.org.bw.	0	IN	NS	cns4004.webhostbox.net.
 mothusi.org.bw.	0	IN	NS	ns1.bwdomains.co.bw.
 mothusi.org.bw.	0	IN	NS	ns2.bwdomains.co.bw.
 mountainavenuecorp.org.bw.	0	IN	NS	ns1.iob.co.bw.
@@ -41819,8 +41835,8 @@ oce.org.bw.	0	IN	NS	cns4003.webhostbox.net.
 oce.org.bw.	0	IN	NS	cns4004.webhostbox.net.
 ohwf.org.bw.	0	IN	NS	ns1.bluehost.com.
 ohwf.org.bw.	0	IN	NS	ns2.bluehost.com.
-okavangofm.org.bw.	0	IN	NS	cns4003.webhostbox.net.
-okavangofm.org.bw.	0	IN	NS	cns4004.webhostbox.net.
+okavangofm.org.bw.	0	IN	NS	ns1.vercel-dns.com.
+okavangofm.org.bw.	0	IN	NS	ns2.vercel-dns.com.
 orano.org.bw.	0	IN	NS	dns1.cscdns.net.
 orano.org.bw.	0	IN	NS	dns2.cscdns.net.
 otbfoundation.org.bw.	0	IN	NS	ns1.md-98.webhostbox.net.
