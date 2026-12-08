@@ -2149,8 +2149,6 @@ f.f.f.1.0.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
 8.0.4.0.2.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
 9.0.4.0.2.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.i3d.net.
 9.0.4.0.2.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
-4.0.5.0.2.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.i3d.net.
-4.0.5.0.2.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
 5.0.5.0.2.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.i3d.net.
 5.0.5.0.2.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.i3d.net.
 0.0.4.3.2.3.6.1.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.i3d.net.
@@ -7685,6 +7683,8 @@ a.a.0.8.5.e.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.inext.cz.
 0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.2.0.f.0.0.a.2.ip6.arpa.	0	IN	NS	dns02.rbmbtnx.net.
 0.6.0.f.0.0.a.2.ip6.arpa.	0	IN	NS	ens1.sll.se.
 0.6.0.f.0.0.a.2.ip6.arpa.	0	IN	NS	ens2.sll.se.
+0.c.1.f.0.0.a.2.ip6.arpa.	0	IN	NS	dns1.wavenetuk.net.
+0.c.1.f.0.0.a.2.ip6.arpa.	0	IN	NS	dns2.wavenetuk.net.
 0.0.0.0.0.0.0.8.2.f.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.itsam.se.
 0.0.0.0.0.0.0.8.2.f.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.itsam.se.
 0.0.0.0.0.0.0.8.2.f.0.0.a.2.ip6.arpa.	0	IN	NS	ns3.itsam.se.
@@ -121849,6 +121849,10 @@ a.3.0.0.0.4.1.e.3.0.a.2.ip6.arpa.	0	IN	NS	ns2.datacheap.ru.
 2.0.0.0.0.0.4.e.3.0.a.2.ip6.arpa.	0	IN	NS	ns2.zavolga.net.
 3.0.0.0.0.0.4.e.3.0.a.2.ip6.arpa.	0	IN	NS	ns1.zavolga.net.
 3.0.0.0.0.0.4.e.3.0.a.2.ip6.arpa.	0	IN	NS	ns2.zavolga.net.
+1.0.0.0.0.4.e.3.0.a.2.ip6.arpa.	0	IN	NS	ns1.zavolga.net.
+1.0.0.0.0.4.e.3.0.a.2.ip6.arpa.	0	IN	NS	ns2.zavolga.net.
+2.0.0.0.0.4.e.3.0.a.2.ip6.arpa.	0	IN	NS	ns1.zavolga.net.
+2.0.0.0.0.4.e.3.0.a.2.ip6.arpa.	0	IN	NS	ns2.zavolga.net.
 0.8.5.e.3.0.a.2.ip6.arpa.	0	IN	NS	dns1.ficolo.net.
 0.8.5.e.3.0.a.2.ip6.arpa.	0	IN	NS	dns2.ficolo.net.
 0.8.5.e.3.0.a.2.ip6.arpa.	0	IN	NS	dns3.ficolo.net.
@@ -124491,6 +124495,14 @@ e.b.a.b.0.4.d.5.4.0.a.2.ip6.arpa.	0	IN	NS	ns2.blix.eu.
 0.4.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns2.datametrix.net.
 3.4.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns1.datametrix.net.
 3.4.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns2.datametrix.net.
+0.0.8.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.cityfibre.com.
+0.0.8.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns4.cityfibre.com.
+1.0.8.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.cityfibre.com.
+1.0.8.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns4.cityfibre.com.
+2.0.8.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.cityfibre.com.
+2.0.8.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns4.cityfibre.com.
+3.0.8.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.cityfibre.com.
+3.0.8.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns4.cityfibre.com.
 1.c.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns1.t-m-net.de.
 1.c.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns2.t-m-net.de.
 7.c.5.6.4.0.a.2.ip6.arpa.	0	IN	NS	ns1.t-m-net.de.
@@ -130108,10 +130120,6 @@ f.f.0.0.0.c.e.b.5.0.a.2.ip6.arpa.	0	IN	NS	ns2.interwerk.de.
 7.4.e.c.5.0.a.2.ip6.arpa.	0	IN	NS	ns2.kuuskaista.com.
 0.c.e.c.5.0.a.2.ip6.arpa.	0	IN	NS	ns1.plusline.de.
 0.c.e.c.5.0.a.2.ip6.arpa.	0	IN	NS	ns2.plusline.de.
-3.0.0.0.0.c.f.c.5.0.a.2.ip6.arpa.	0	IN	NS	pdns1.wareserv.com.
-3.0.0.0.0.c.f.c.5.0.a.2.ip6.arpa.	0	IN	NS	pdns2.wareserv.com.
-4.0.0.0.0.c.f.c.5.0.a.2.ip6.arpa.	0	IN	NS	pdns1.wareserv.com.
-4.0.0.0.0.c.f.c.5.0.a.2.ip6.arpa.	0	IN	NS	pdns2.wareserv.com.
 0.0.d.5.0.a.2.ip6.arpa.	0	IN	NS	ns-160.awsdns-20.com.
 0.0.d.5.0.a.2.ip6.arpa.	0	IN	NS	ns-569.awsdns-07.net.
 0.0.d.5.0.a.2.ip6.arpa.	0	IN	NS	ns-1321.awsdns-37.org.
@@ -133210,6 +133218,8 @@ f.6.5.1.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ulla.ns.cloudflare.com.
 8.9.5.1.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns3.he.net.
 8.9.5.1.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns4.he.net.
 8.9.5.1.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns5.he.net.
+f.9.5.1.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns1.blognot.co.
+f.9.5.1.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns2.blognot.co.
 2.b.5.1.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns1.as210880.net.
 2.b.5.1.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns2.as210880.net.
 c.b.5.1.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns.s4nd.ro.
@@ -148177,6 +148187,8 @@ b.f.0.4.f.b.b.0.a.2.ip6.arpa.	0	IN	NS	pns72.cloudns.com.
 3.0.0.0.4.c.b.d.b.0.a.2.ip6.arpa.	0	IN	DS	32726 13 2 ad4665ee4d8f84acda487c48c872f84b5b37bff9b520468b48b1116cafbe3350
 0.4.c.d.b.0.a.2.ip6.arpa.	0	IN	NS	ns1.b3online.es.
 0.4.c.d.b.0.a.2.ip6.arpa.	0	IN	NS	ns2.b3online.es.
+0.4.c.d.b.0.a.2.ip6.arpa.	0	IN	NS	ns3.b3online.es.
+0.4.c.d.b.0.a.2.ip6.arpa.	0	IN	DS	21924 13 2 af8b24e74c4d5c74c14649365da447c8f11c53cf1421fd974d29d2deb4b8e2d7
 0.8.c.d.b.0.a.2.ip6.arpa.	0	IN	NS	ns1.inleed.net.
 0.8.c.d.b.0.a.2.ip6.arpa.	0	IN	NS	ns2.inleed.net.
 1.8.c.d.b.0.a.2.ip6.arpa.	0	IN	NS	ns1.inleed.net.
@@ -150190,30 +150202,54 @@ b.0.0.c.e.6.c.0.a.2.ip6.arpa.	0	IN	NS	armfazh.ns.cloudflare.com.
 6.4.1.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns2.as39305.net.
 7.4.1.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns1.as39305.net.
 7.4.1.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns2.as39305.net.
-0.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-a.schrimpe.de.
-0.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-b.schrimpe.de.
-0.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.kiez.net.
-1.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-a.schrimpe.de.
-1.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-b.schrimpe.de.
-1.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.kiez.net.
-2.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-a.schrimpe.de.
-2.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-b.schrimpe.de.
-2.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.kiez.net.
-3.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-a.schrimpe.de.
-3.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-b.schrimpe.de.
-3.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.kiez.net.
-4.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-a.schrimpe.de.
-4.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-b.schrimpe.de.
-4.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.kiez.net.
-5.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-a.schrimpe.de.
-5.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-b.schrimpe.de.
-5.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.kiez.net.
-6.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-a.schrimpe.de.
-6.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-b.schrimpe.de.
-6.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.kiez.net.
-7.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-a.schrimpe.de.
-7.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-b.schrimpe.de.
-7.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.kiez.net.
+0.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.tecl.fmt32.net.
+0.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-d.tecl.fmt32.net.
+0.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-e.tecl.fmt32.net.
+0.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-a.tecl.fmt32.net.
+0.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-b.tecl.fmt32.net.
+0.8.2.7.c.0.a.2.ip6.arpa.	0	IN	DS	34365 13 2 ec457965e3dafb4fa1119c6cd04877a57951ddfb5de8322403f1d72ee5ee0966
+1.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.tecl.fmt32.net.
+1.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-d.tecl.fmt32.net.
+1.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-e.tecl.fmt32.net.
+1.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-a.tecl.fmt32.net.
+1.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-b.tecl.fmt32.net.
+1.8.2.7.c.0.a.2.ip6.arpa.	0	IN	DS	37874 13 2 cc4e3a3c4ab5aaf446ae0ddcda0249032365e47e461bdc012d13b45c3869b9dd
+2.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.tecl.fmt32.net.
+2.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-d.tecl.fmt32.net.
+2.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-e.tecl.fmt32.net.
+2.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-a.tecl.fmt32.net.
+2.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-b.tecl.fmt32.net.
+2.8.2.7.c.0.a.2.ip6.arpa.	0	IN	DS	12529 13 2 7543df25ced30d19f4dd34ffca201bca1152d1cbd3525a2b502d156944e6d6c8
+3.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.tecl.fmt32.net.
+3.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-d.tecl.fmt32.net.
+3.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-e.tecl.fmt32.net.
+3.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-a.tecl.fmt32.net.
+3.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-b.tecl.fmt32.net.
+3.8.2.7.c.0.a.2.ip6.arpa.	0	IN	DS	24141 13 2 e75e55b5ee4d69f5637baae107629d412eb4832340fdb0abfcd201e41fdbce18
+4.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.tecl.fmt32.net.
+4.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-d.tecl.fmt32.net.
+4.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-e.tecl.fmt32.net.
+4.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-a.tecl.fmt32.net.
+4.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-b.tecl.fmt32.net.
+4.8.2.7.c.0.a.2.ip6.arpa.	0	IN	DS	1569 13 2 44345f62b6e6586bc7fdf09b4994252af0806c8b86898df1b07402bbe2d5f958
+5.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.tecl.fmt32.net.
+5.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-d.tecl.fmt32.net.
+5.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-e.tecl.fmt32.net.
+5.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-a.tecl.fmt32.net.
+5.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-b.tecl.fmt32.net.
+5.8.2.7.c.0.a.2.ip6.arpa.	0	IN	DS	55129 13 2 c156585ce9fbd2efc157e9f2b9185c648db71162623820bfcec8df064e8bd2eb
+6.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.tecl.fmt32.net.
+6.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-d.tecl.fmt32.net.
+6.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-e.tecl.fmt32.net.
+6.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-a.tecl.fmt32.net.
+6.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-b.tecl.fmt32.net.
+6.8.2.7.c.0.a.2.ip6.arpa.	0	IN	DS	10932 13 2 058f19792bfcd362f7cae97716297bfadf1de92d39b52c17da9ae3b5b87d7ad3
+7.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-c.tecl.fmt32.net.
+7.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-d.tecl.fmt32.net.
+7.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	dns-e.tecl.fmt32.net.
+7.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-a.tecl.fmt32.net.
+7.8.2.7.c.0.a.2.ip6.arpa.	0	IN	NS	technitium-b.tecl.fmt32.net.
+7.8.2.7.c.0.a.2.ip6.arpa.	0	IN	DS	4944 13 2 fffa5962f0428414bb9a1acb09a473b29e21adf5b14a2dfcb80aa5a206815394
 0.4.3.7.c.0.a.2.ip6.arpa.	0	IN	NS	ns.spacecom.cz.
 0.4.3.7.c.0.a.2.ip6.arpa.	0	IN	NS	scare.spacecom.cz.
 0.4.3.7.c.0.a.2.ip6.arpa.	0	IN	DS	42626 13 2 fb5fb05140018057df94828638a0cbd4eaa01108e1ac684f69518b6cfd28f8bb
