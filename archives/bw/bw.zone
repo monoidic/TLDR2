@@ -2,7 +2,7 @@ bw.	0	IN	NS	pch.nic.net.bw.
 bw.	0	IN	NS	dns1.nic.net.bw.
 bw.	0	IN	NS	ns-bw.afrinic.net.
 bw.	0	IN	NS	master.btc.net.bw.
-bw.	0	IN	DNSKEY	256 3 13 3pwG2mxfPCQ/9gz9sAaVrWRTzqX/a74h0QWhu1gT8BiVq5OIhL2hGRuTrUCAuv5hFt68+GtsqtzklSyyOAdlXg== ;{id = 65516 (zsk), size = 256b}
+bw.	0	IN	DNSKEY	256 3 13 Ltyj2u6RiS2DIBZ8LhwdC6zp7pGn7yWUwKNVAT+uz4v9K2VY0cAXp4RmD7Wn400qSr0UT7v6mYn82NuoUj9fFg== ;{id = 54435 (zsk), size = 256b}
 bw.	0	IN	DNSKEY	257 3 13 ZyV13l2yVxCeDGcnzFmE8AJjgzuJ6At1xtpBmNNzdFeDwVIzkgAhBEI3oa2oXfTP1B5H0gDtkbZj8u2otuvbQA== ;{id = 62453 (ksk), size = 256b}
 bw.	0	IN	NSEC3PARAM	1 0 0 d186d58bdaed4c8d 
 bw.	0	IN	CDS	62453 13 2 1b7c41a7c6f3b9cd7419cb595c52f2600f3eb68dce41829ad3bc596ea2250281
@@ -1739,10 +1739,10 @@ adrenomed.co.bw.	0	IN	NS	ns2.debunked.website.
 ads.co.bw.	0	IN	NS	ns1.nsl.co.bw.
 ads.co.bw.	0	IN	NS	ns2.nsl.co.bw.
 ads.co.bw.	0	IN	NS	ns3.nsl.co.bw.
-adslist.co.bw.	0	IN	NS	dns1.webmart.co.bw.
-adslist.co.bw.	0	IN	NS	dns2.webmart.co.bw.
-adslist.co.bw.	0	IN	NS	dns3.webmart.co.bw.
-adslist.co.bw.	0	IN	NS	dns4.webmart.co.bw.
+adslist.co.bw.	0	IN	NS	ns-290.awsdns-36.com.
+adslist.co.bw.	0	IN	NS	ns-864.awsdns-44.net.
+adslist.co.bw.	0	IN	NS	ns-1158.awsdns-16.org.
+adslist.co.bw.	0	IN	NS	ns-1757.awsdns-27.co.uk.
 advancedglobal.co.bw.	0	IN	NS	ns216.cloudwebhosting.com.
 advancedglobal.co.bw.	0	IN	NS	ns217.cloudwebhosting.com.
 advancewendys.co.bw.	0	IN	NS	ns1.cp-40.webhostbox.net.
@@ -6552,8 +6552,8 @@ brightbox.co.bw.	0	IN	NS	ns2.ambassadoroftheholyspiritchurch.uk.
 brightcolours.co.bw.	0	IN	NS	dns3.divineconcepts.net.bw.
 brightcolours.co.bw.	0	IN	NS	dns4.divineconcepts.net.bw.
 brightcredit.co.bw.	0	IN	NS	ns1.first-ns.de.
-brightcredit.co.bw.	0	IN	NS	robotns2.first-ns.de.
-brightcredit.co.bw.	0	IN	NS	robotns3.first-ns.de.
+brightcredit.co.bw.	0	IN	NS	robotns2.second-ns.de.
+brightcredit.co.bw.	0	IN	NS	robotns3.second-ns.com.
 brightimpact.co.bw.	0	IN	NS	ns1.neondns.com.
 brightimpact.co.bw.	0	IN	NS	ns2.neondns.com.
 brightlabs.co.bw.	0	IN	NS	ns1.auserver.com.au.
@@ -8305,7 +8305,9 @@ cityrefrig.co.bw.	0	IN	NS	ns1uul.vbnservices.net.
 cityrefrig.co.bw.	0	IN	NS	ns2vbn.vbnservices.net.
 cityrelevance.co.bw.	0	IN	NS	cns4003.webhostbox.net.
 cityrelevance.co.bw.	0	IN	NS	cns4004.webhostbox.net.
+citysafari.co.bw.	0	IN	NS	ns1.vercel-dns.com.
 citysafari.co.bw.	0	IN	NS	ns1.dns-parking.com.
+citysafari.co.bw.	0	IN	NS	ns2.vercel-dns.com.
 citysafari.co.bw.	0	IN	NS	ns2.dns-parking.com.
 cityscapeapartments.co.bw.	0	IN	NS	ns1.bwdomains.co.bw.
 cityscapeapartments.co.bw.	0	IN	NS	ns2.bwdomains.co.bw.
@@ -8879,6 +8881,8 @@ conesco.co.bw.	0	IN	NS	vda5400a.trouble-free.net.
 conesco.co.bw.	0	IN	NS	vda5400b.trouble-free.net.
 conferences.co.bw.	0	IN	NS	cass.ns.cloudflare.com.
 conferences.co.bw.	0	IN	NS	todd.ns.cloudflare.com.
+confiancebotswana.co.bw.	0	IN	NS	zara.ns.cloudflare.com.
+confiancebotswana.co.bw.	0	IN	NS	derek.ns.cloudflare.com.
 confidencelab.co.bw.	0	IN	NS	ns1.vercel-dns.com.
 confidencelab.co.bw.	0	IN	NS	ns2.vercel-dns.com.
 confluencetours.co.bw.	0	IN	NS	ns1.bluehost.com.
@@ -11743,14 +11747,14 @@ efil.co.bw.	0	IN	NS	cns4003.webhostbox.net.
 efil.co.bw.	0	IN	NS	cns4004.webhostbox.net.
 egcbabcock.co.bw.	0	IN	NS	ns1uul.vbnservices.net.
 egcbabcock.co.bw.	0	IN	NS	ns2vbn.vbnservices.net.
-egcouriers.co.bw.	0	IN	NS	ns1.mysecurecloudhost.com.
-egcouriers.co.bw.	0	IN	NS	ns2.mysecurecloudhost.com.
-egcouriers.co.bw.	0	IN	NS	ns3.mysecurecloudhost.com.
-egcouriers.co.bw.	0	IN	NS	ns4.mysecurecloudhost.com.
-egh.co.bw.	0	IN	NS	ns1.mysecurecloudhost.com.
-egh.co.bw.	0	IN	NS	ns2.mysecurecloudhost.com.
-egh.co.bw.	0	IN	NS	ns3.mysecurecloudhost.com.
-egh.co.bw.	0	IN	NS	ns4.mysecurecloudhost.com.
+egcouriers.co.bw.	0	IN	NS	ns1.jasmintechbw.com.
+egcouriers.co.bw.	0	IN	NS	ns2.jasmintechbw.com.
+egcouriers.co.bw.	0	IN	NS	ns3.jasmintechbw.com.
+egcouriers.co.bw.	0	IN	NS	ns4.jasmintechbw.com.
+egh.co.bw.	0	IN	NS	ns1.jasmintechbw.com.
+egh.co.bw.	0	IN	NS	ns2.jasmintechbw.com.
+egh.co.bw.	0	IN	NS	ns3.jasmintechbw.com.
+egh.co.bw.	0	IN	NS	ns4.jasmintechbw.com.
 eglegalpractice.co.bw.	0	IN	NS	ns1.siteground.net.
 eglegalpractice.co.bw.	0	IN	NS	ns2.siteground.net.
 egroup.co.bw.	0	IN	NS	cns4003.webhostbox.net.
@@ -12099,6 +12103,10 @@ emis.co.bw.	0	IN	NS	ns3.greengeeks.com.
 emis.co.bw.	0	IN	NS	ns4.greengeeks.com.
 emitsolutions.co.bw.	0	IN	NS	rs54a.registrar-servers.com.
 emitsolutions.co.bw.	0	IN	NS	rs54b.registrar-servers.com.
+emmerich.co.bw.	0	IN	NS	dns1.divineconcepts.net.bw.
+emmerich.co.bw.	0	IN	NS	dns2.divineconcepts.net.bw.
+emmerich.co.bw.	0	IN	NS	dns3.divineconcepts.net.bw.
+emmerich.co.bw.	0	IN	NS	dns4.divineconcepts.net.bw.
 emobility.co.bw.	0	IN	NS	ns1.webmart.co.bw.
 emobility.co.bw.	0	IN	NS	ns2.webmart.co.bw.
 emoney.co.bw.	0	IN	NS	ns1.drpl.co.bw.
@@ -12131,6 +12139,10 @@ employeeafricasummit.co.bw.	0	IN	NS	info873950.mars.orderbox-dns.com.
 employeeafricasummit.co.bw.	0	IN	NS	info873950.earth.orderbox-dns.com.
 employeeafricasummit.co.bw.	0	IN	NS	info873950.venus.orderbox-dns.com.
 employeeafricasummit.co.bw.	0	IN	NS	info873950.mercury.orderbox-dns.com.
+empor3000.co.bw.	0	IN	NS	bwadomains.mars.orderbox-dns.com.
+empor3000.co.bw.	0	IN	NS	bwadomains.earth.orderbox-dns.com.
+empor3000.co.bw.	0	IN	NS	bwadomains.venus.orderbox-dns.com.
+empor3000.co.bw.	0	IN	NS	bwadomains.mercury.orderbox-dns.com.
 empowerisk.co.bw.	0	IN	NS	ns1.cp-31.webhostbox.net.
 empowerisk.co.bw.	0	IN	NS	ns2.cp-31.webhostbox.net.
 empreusgroup.co.bw.	0	IN	NS	bwadomains.mars.orderbox-dns.com.
@@ -13259,10 +13271,8 @@ fego.co.bw.	0	IN	NS	ole.nconnect.co.bw.
 fego.co.bw.	0	IN	NS	badhi.nconnect.co.bw.
 fekhutha.co.bw.	0	IN	NS	ns1.md-uk-1.webhostbox.net.
 fekhutha.co.bw.	0	IN	NS	ns2.md-uk-1.webhostbox.net.
-femmedclinic.co.bw.	0	IN	NS	dns1.webmart.co.bw.
-femmedclinic.co.bw.	0	IN	NS	dns2.webmart.co.bw.
-femmedclinic.co.bw.	0	IN	NS	dns3.webmart.co.bw.
-femmedclinic.co.bw.	0	IN	NS	dns4.webmart.co.bw.
+femmedclinic.co.bw.	0	IN	NS	dom.ns.cloudflare.com.
+femmedclinic.co.bw.	0	IN	NS	dara.ns.cloudflare.com.
 femmeforte.co.bw.	0	IN	NS	ns1.md-92.webhostbox.net.
 femmeforte.co.bw.	0	IN	NS	ns2.md-92.webhostbox.net.
 femmehealth.co.bw.	0	IN	NS	dns1.divineconcepts.net.bw.
@@ -16193,8 +16203,8 @@ happyslink.co.bw.	0	IN	NS	ns1n712.extrainfra.com.
 happyslink.co.bw.	0	IN	NS	ns2n712.extrainfra.com.
 hardwaresupplies.co.bw.	0	IN	NS	ole.nconnect.co.bw.
 hardwaresupplies.co.bw.	0	IN	NS	badhi.nconnect.co.bw.
-hardwoodwholesalers.co.bw.	0	IN	NS	ns1.bwdomains.co.bw.
-hardwoodwholesalers.co.bw.	0	IN	NS	ns2.bwdomains.co.bw.
+hardwoodwholesalers.co.bw.	0	IN	NS	ali.ns.cloudflare.com.
+hardwoodwholesalers.co.bw.	0	IN	NS	cameron.ns.cloudflare.com.
 harmonyisland.co.bw.	0	IN	NS	ns1.cp-50.webhostbox.net.
 harmonyisland.co.bw.	0	IN	NS	ns2.cp-50.webhostbox.net.
 harrismetaltrading.co.bw.	0	IN	NS	alan.ns.cloudflare.com.
@@ -32100,6 +32110,8 @@ sedibeng.co.bw.	0	IN	NS	ns1.tld-ns.net.
 sedibeng.co.bw.	0	IN	NS	ns2.tld-ns.com.
 sedibeng.co.bw.	0	IN	NS	ns3.tld-ns.net.
 sedibeng.co.bw.	0	IN	NS	ns4.tld-ns.com.
+sedibengcasino.co.bw.	0	IN	NS	lex.ns.cloudflare.com.
+sedibengcasino.co.bw.	0	IN	NS	bailey.ns.cloudflare.com.
 sedibengcasino.co.bw.	0	IN	NS	ns1uul.vbnservices.net.
 sedibengcasino.co.bw.	0	IN	NS	ns2vbn.vbnservices.net.
 sedimolaw.co.bw.	0	IN	NS	ns1.maranyane.digital.
@@ -34857,8 +34869,8 @@ synergia.co.bw.	0	IN	NS	ns2.systalink.com.
 synergia.co.bw.	0	IN	NS	ns3.systalink.com.
 synergy.co.bw.	0	IN	NS	ns05.domaincontrol.com.
 synergy.co.bw.	0	IN	NS	ns06.domaincontrol.com.
-synergyca.co.bw.	0	IN	NS	mx1.hostinger.com.
-synergyca.co.bw.	0	IN	NS	mx2.hostinger.com.
+synergyca.co.bw.	0	IN	NS	ns1.dns-parking.com.
+synergyca.co.bw.	0	IN	NS	ns2.dns-parking.com.
 synergygroup.co.bw.	0	IN	NS	ns.mainnameserver.com.
 synergygroup.co.bw.	0	IN	NS	ns2.mainnameserver.com.
 synergylogistics.co.bw.	0	IN	NS	ns05.domaincontrol.com.
@@ -39246,8 +39258,8 @@ wirespeed.co.bw.	0	IN	NS	ns1.tswanadomains.xyz.
 wirespeed.co.bw.	0	IN	NS	ns2.tswanadomains.xyz.
 wirespeedsolutions.co.bw.	0	IN	NS	ns1.tdserver.us.
 wirespeedsolutions.co.bw.	0	IN	NS	ns2.tdserver.us.
-wisdomeagles.co.bw.	0	IN	NS	ns2.dns-parking.com.
 wisdomeagles.co.bw.	0	IN	NS	orbit.dns-parking.com.
+wisdomeagles.co.bw.	0	IN	NS	horizon.dns-parking.com.
 wise.co.bw.	0	IN	NS	ns1.wise.co.bw.
 wise.co.bw.	0	IN	NS	ns2.wise.co.bw.
 ns1.wise.co.bw.	0	IN	A	154.70.144.70
@@ -40027,6 +40039,8 @@ gov.bw.	0	IN	NS	ns4.gov.bw.
 gov.bw.	0	IN	NS	ns5.gov.bw.
 ns4.gov.bw.	0	IN	A	196.216.163.125
 ns5.gov.bw.	0	IN	A	196.216.163.126
+grandpalm.bw.	0	IN	NS	lex.ns.cloudflare.com.
+grandpalm.bw.	0	IN	NS	bailey.ns.cloudflare.com.
 grandpalm.bw.	0	IN	NS	ns1uul.vbnservices.net.
 grandpalm.bw.	0	IN	NS	ns2vbn.vbnservices.net.
 h.bw.	0	IN	NS	ns1.dreamhost.com.
@@ -40349,6 +40363,9 @@ afrix.net.bw.	0	IN	NS	ns3.iob.co.bw.
 ampilifiedheights.net.bw.	0	IN	NS	ns1.iob.co.bw.
 ampilifiedheights.net.bw.	0	IN	NS	ns2.iob.co.bw.
 ampilifiedheights.net.bw.	0	IN	NS	ns3.iob.co.bw.
+anderson.net.bw.	0	IN	NS	ns1.opq.net.bw.
+anderson.net.bw.	0	IN	NS	ns2.opq.net.bw.
+anderson.net.bw.	0	IN	NS	ns3.opq.net.bw.
 apphub.net.bw.	0	IN	NS	stan.ns.cloudflare.com.
 apphub.net.bw.	0	IN	NS	grace.ns.cloudflare.com.
 artemis.net.bw.	0	IN	NS	ns1.supercp.com.

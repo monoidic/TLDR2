@@ -354,9 +354,9 @@ c.9.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	c.tld.sk.
 0.c.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns2.rdns.de.
 4.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns0.medianetitalia.net.
 4.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns1.medianetitalia.net.
-8.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns1.smn.lv.
-8.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns2.smn.lv.
-8.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	55270 13 2 f83bcbc8dfa4365e5b8047c8afb7797fbb51d5e94f9eb46c04a1b54d73feed99
+8.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	fred.ns.cloudflare.com.
+8.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	becky.ns.cloudflare.com.
+8.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	2371 13 2 257bf1ac33d003195cde339fdaa98aafe900d864cbd6531bcace572c6edd3905
 c.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns1.cateno.net.
 c.d.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns2.cateno.net.
 8.e.0.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ans.nsys.cz.
@@ -936,10 +936,6 @@ c.e.8.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	dns-04.2sic.net.
 0.0.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	pns32.cloudns.net.
 4.0.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns1.itservice-bg.net.
 4.0.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns2.itservice-bg.net.
-8.1.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns1.desec.io.
-8.1.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns2.desec.org.
-8.1.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	52098 13 2 0d5190412963bd31a2bcaa9801763ce9b98942acd0afa9166aad7ae5732f1a54
-8.1.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	52098 13 4 d74ce999fefebeb95bd37aaf39e39ee90884f44770b4bb231b0c481762e129ec158e286076dbb2d919a093ab930196eb
 c.1.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	dns-1.org.
 c.1.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	dns-2.org.
 4.2.9.0.8.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns1.uni-sofia.bg.
@@ -2069,7 +2065,7 @@ c.4.3.0.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns5.fraunhofer.de.
 0.7.3.0.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns0.bknix.net.
 0.7.3.0.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	sunic.sunet.se.
 0.7.3.0.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns-ietf.nlnetlabs.nl.
-0.7.3.0.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	64667 13 2 2e7c67058eb5e004a8d8e4f3ccb4ae6706c8e3d22991ebe5f4bbea30efd3552e
+0.7.3.0.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	60245 14 2 fa202ad9aaa4935a1ae85501b041185473a4f96d7e37540f0c5f7c0bd94d576f
 0.0.0.0.4.7.3.0.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns1.he.net.
 0.0.0.0.4.7.3.0.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns2.he.net.
 0.0.0.0.4.7.3.0.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns3.he.net.
@@ -3209,25 +3205,25 @@ c.c.1.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	nordic.excedodns.net.
 0.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns0.bknix.net.
 0.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	sunic.sunet.se.
 0.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns-ietf.nlnetlabs.nl.
-0.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	8691 13 2 e5e09dd9f888d5286937904f6e394500004304fc0d671dbe5bd57285648db0be
+0.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	11914 14 2 6904e208a0e1d2a17b53c4a25b4d87d8c9043924258d13feac82991398398bec
 1.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns.iad.hactrn.net.
 1.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns.sea.hactrn.net.
 1.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns0.bknix.net.
 1.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	sunic.sunet.se.
 1.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns-ietf.nlnetlabs.nl.
-1.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	64722 13 2 388e49feb7e7ab310a72e11b3102e6df5186599355e70eb37d1272abe206f3b3
+1.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	58174 14 2 a6bc805adb088805e13092d5c3f6b900ea0c21b81a507bcb067df27b965dbf1e
 2.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns.iad.hactrn.net.
 2.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns.sea.hactrn.net.
 2.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns0.bknix.net.
 2.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	sunic.sunet.se.
 2.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns-ietf.nlnetlabs.nl.
-2.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	58326 13 2 57c6cf67dee0662a55d38329bd94ca6aef239c1212c199f1cbf6e7249d18fda3
+2.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	46832 14 2 e6878da81e4b8a104ba71c723eafd520517049c7b0d5818651520b423d8bcd1b
 3.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns.iad.hactrn.net.
 3.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns.sea.hactrn.net.
 3.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns0.bknix.net.
 3.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	sunic.sunet.se.
 3.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns-ietf.nlnetlabs.nl.
-3.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	22696 13 2 0341ac8629079ca83efe759fadbc8e60cb21d7de4163e9a15022ba8b38fd9ef2
+3.3.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	62335 14 2 6b9a9c281b8df781f0a89f71f8b63fe4330bfd2fa8f5e065eb5e61a3411d0bd7
 8.4.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	v63.anahinet.info.
 8.4.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	v64.anahinet.info.
 c.4.2.1.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	nsa.dnsnode.net.
@@ -5177,6 +5173,8 @@ c.9.e.2.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ns58-cloud.nic.ru.
 0.b.e.2.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	dns-1.j8k.dev.
 0.b.e.2.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	dns-2.j8k.dev.
 0.b.e.2.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	dns-3.j8k.dev.
+0.b.e.2.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	51343 14 2 160fc7a90b7aacc95ac26ba8de7689c87ce472c66ab86b1d9b86cad799deac8d
+0.b.e.2.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	51343 14 4 154be4b113a760fa98dbda2d7d106d49ffca0ac1b395db36d3317370db57bcebee095a9c69d458acd833f2b441aa8f06
 4.b.e.2.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ansse1.idp.pingex.net.
 4.b.e.2.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	NS	ansse1.olh.pingex.net.
 4.b.e.2.c.7.6.0.1.0.0.2.ip6.arpa.	0	IN	DS	14114 13 2 f860c074319330b0f1d216d6ecebe3f7b85cc0cd5477b5d71a9976a79bc204b2
