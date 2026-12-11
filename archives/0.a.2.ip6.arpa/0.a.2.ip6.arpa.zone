@@ -98802,8 +98802,8 @@ f.2.1.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns2.doo.hu.
 2.1.a.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns2.0-0.hu.
 3.1.a.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns1.rackforest.hu.
 3.1.a.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	sns1.rackforest.hu.
-1.a.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns1.tahio.in.
-1.a.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns2.tahio.in.
+1.a.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns1.rackforest.hu.
+1.a.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	sns1.rackforest.hu.
 4.a.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns1.kyr.cc.
 4.a.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	ns2.kyr.cc.
 8.a.b.0.0.0.0.e.e.6.1.0.a.2.ip6.arpa.	0	IN	NS	maya.ns.cloudflare.com.
@@ -102756,6 +102756,27 @@ a.0.0.0.8.7.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns3.mnogodns.net.
 8.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns0.coloclue.net.
 8.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns5.coloclue.net.
 8.9.8.0.2.0.a.2.ip6.arpa.	0	IN	DS	7013 13 2 20aaea1869fa388354fde3642950303dc8cf785df88e5e925b38561c7b533011
+9.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns0.coloclue.net.
+9.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns5.coloclue.net.
+9.9.8.0.2.0.a.2.ip6.arpa.	0	IN	DS	41361 13 2 76035b4ac6a36498bc9ca95c2a4e3b5f700afea1a7d2c666b758faa27fd1b945
+a.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns0.coloclue.net.
+a.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns5.coloclue.net.
+a.9.8.0.2.0.a.2.ip6.arpa.	0	IN	DS	9680 13 2 ddbdcfba65f0eadceb8e8270344e7e300ee4b0e8ad35b72c192e644bcbfe19f4
+b.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns0.coloclue.net.
+b.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns5.coloclue.net.
+b.9.8.0.2.0.a.2.ip6.arpa.	0	IN	DS	1067 13 2 e1d87a3baa697b7b33654d161d01c4ce1895f5e9768544231ec88f42911870be
+c.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns0.coloclue.net.
+c.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns5.coloclue.net.
+c.9.8.0.2.0.a.2.ip6.arpa.	0	IN	DS	60532 13 2 4156242fdd12d715d9d1f5a4f68407169746606da76b88fe82bc6cbc3069cbf9
+d.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns0.coloclue.net.
+d.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns5.coloclue.net.
+d.9.8.0.2.0.a.2.ip6.arpa.	0	IN	DS	40917 13 2 3ccbdbafd800998b7bb0846ff051405a8c9c091a0d2b8662eb8428f22c9989e6
+e.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns0.coloclue.net.
+e.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns5.coloclue.net.
+e.9.8.0.2.0.a.2.ip6.arpa.	0	IN	DS	22344 13 2 f72c7876a99dc5247c8ece2ebff8edeccfc7190f0ba985d90b3c0d7dab5a7cef
+f.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns0.coloclue.net.
+f.9.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns5.coloclue.net.
+f.9.8.0.2.0.a.2.ip6.arpa.	0	IN	DS	45179 13 2 c4d1cf14c262d13668abc71173720d30552fc7d851e86878f2b9cb058e634cb3
 0.a.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	dns1.six-sidb.de.
 0.a.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	dns2.six-sidb.de.
 8.a.8.0.2.0.a.2.ip6.arpa.	0	IN	NS	ns.sovamua.com.
@@ -158406,6 +158427,9 @@ d.1.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	DS	2371 13 2 6a6d89aaca314f168bdc4e6e3140fd
 0.f.3.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns3.he.net.
 0.f.3.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns4.he.net.
 0.f.3.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns5.he.net.
+0.4.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.desec.io.
+0.4.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.desec.org.
+0.4.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	DS	21826 13 2 dfadd8851a0c01a6f7ff017e780ebed21d8a71d3a7f1ac320c0e57d65f1b5541
 4.5.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.mijndns.net.
 4.5.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.mijndns.eu.
 4.5.0.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns3.mijndns.net.

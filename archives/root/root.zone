@@ -801,6 +801,7 @@ analytics.	0	IN	NS	ns1.dns.nic.analytics.
 analytics.	0	IN	NS	ns2.dns.nic.analytics.
 analytics.	0	IN	NS	ns3.dns.nic.analytics.
 analytics.	0	IN	DS	31084 8 2 c08755f7be6273af24944d2fc49c0d1590ddd440aaa7440a08ffc67e2288c5a1
+analytics.	0	IN	DS	43553 13 2 943c4634950214f0a68f2b7efd3fa301f6d04b8dc8dc1d16e800a111f125e433
 a.nic.analytics.	0	IN	A	37.209.192.10
 a.nic.analytics.	0	IN	AAAA	2001:dcd:1::10
 b.nic.analytics.	0	IN	A	37.209.194.10
@@ -13592,6 +13593,7 @@ pn.	0	IN	NS	dnsa.nic.pn.
 pn.	0	IN	NS	dnsb.nic.pn.
 pn.	0	IN	NS	dnsc.nic.pn.
 pn.	0	IN	NS	dnsd.nic.pn.
+pn.	0	IN	DS	55368 13 2 232c2254b7a82636f9ab0af5f8b2bbb3a06ebe15eaecab255b19fc983be97c10
 dns1.nic.pn.	0	IN	A	213.248.219.128
 dns1.nic.pn.	0	IN	AAAA	2a01:618:403::128
 dns2.nic.pn.	0	IN	A	103.49.83.128
