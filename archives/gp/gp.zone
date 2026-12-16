@@ -6,6 +6,10 @@ gp.	0	IN	NS	ns-gp.nic.fr.
 gp.	0	IN	MX	10 ns1.nic.gp.
 0.gp.	0	IN	NS	ns21.kv.de.
 0.gp.	0	IN	NS	ns22.kv.de.
+00.gp.	0	IN	NS	n1.xundns.com.
+00.gp.	0	IN	NS	n2.xundns.com.
+01.gp.	0	IN	NS	n1.xundns.com.
+01.gp.	0	IN	NS	n2.xundns.com.
 01net.gp.	0	IN	NS	ns1.safebrands.fr.
 01net.gp.	0	IN	NS	ns2.safebrands.eu.
 01net.gp.	0	IN	NS	ns3.safebrands.com.
@@ -581,6 +585,8 @@ aroma-zone.gp.	0	IN	NS	ns2.safebrands.eu.
 aroma-zone.gp.	0	IN	NS	ns3.safebrands.com.
 aroma-zone.gp.	0	IN	NS	ns4.safebrands.org.
 aroma-zone.gp.	0	IN	NS	ns5.safebrands.tech.
+arredo3.gp.	0	IN	NS	ns1.register.it.
+arredo3.gp.	0	IN	NS	ns2.register.it.
 arrow.gp.	0	IN	NS	pdns77.ultradns.biz.
 arrow.gp.	0	IN	NS	pdns77.ultradns.com.
 arrow.gp.	0	IN	NS	pdns77.ultradns.net.
@@ -2551,7 +2557,6 @@ groupefeuvert.gp.	0	IN	NS	ns4.safebrands.org.
 groupefeuvert.gp.	0	IN	NS	ns5.safebrands.tech.
 groupelacour.gp.	0	IN	NS	dns1.hosteur.com.
 groupelacour.gp.	0	IN	NS	dns2.hosteur.com.
-grupopatio.gp.	0	IN	NS	harmony.ns.cloudflare.com.
 gs.gp.	0	IN	NS	ns1.dan.com.
 gs.gp.	0	IN	NS	ns2.dan.com.
 gsa.gp.	0	IN	NS	ns17.ovh.net.
