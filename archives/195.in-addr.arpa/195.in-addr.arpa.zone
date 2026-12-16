@@ -28272,6 +28272,8 @@
 111.208.195.in-addr.arpa.	0	IN	NS	ns8-l5.nic.ru.
 112.208.195.in-addr.arpa.	0	IN	NS	ns.stu.neva.ru.
 112.208.195.in-addr.arpa.	0	IN	NS	ns.neva.ru.
+113.208.195.in-addr.arpa.	0	IN	NS	ns1.reg.ru.
+113.208.195.in-addr.arpa.	0	IN	NS	ns2.reg.ru.
 114.208.195.in-addr.arpa.	0	IN	NS	ns1.interkonekt.ru.
 114.208.195.in-addr.arpa.	0	IN	NS	ns2.interkonekt.ru.
 115.208.195.in-addr.arpa.	0	IN	NS	ns1.interkonekt.ru.
@@ -54370,10 +54372,74 @@
 7.80.60.195.in-addr.arpa.	0	IN	CNAME	7.0-63.80.60.195.in-addr.arpa.
 8.80.60.195.in-addr.arpa.	0	IN	CNAME	8.0-63.80.60.195.in-addr.arpa.
 9.80.60.195.in-addr.arpa.	0	IN	CNAME	9.0-63.80.60.195.in-addr.arpa.
-128.85.60.195.in-addr.arpa.	0	IN	NS	dns51.cloudns.net.
-128.85.60.195.in-addr.arpa.	0	IN	NS	dns52.cloudns.net.
-128.85.60.195.in-addr.arpa.	0	IN	NS	dns53.cloudns.net.
-128.85.60.195.in-addr.arpa.	0	IN	NS	dns54.cloudns.net.
+128.85.60.195.in-addr.arpa.	0	IN	CNAME	128.128-191.85.60.195.in-addr.arpa.
+128-191.85.60.195.in-addr.arpa.	0	IN	NS	dns51.cloudns.net.
+128-191.85.60.195.in-addr.arpa.	0	IN	NS	dns52.cloudns.net.
+128-191.85.60.195.in-addr.arpa.	0	IN	NS	dns53.cloudns.net.
+128-191.85.60.195.in-addr.arpa.	0	IN	NS	dns54.cloudns.net.
+129.85.60.195.in-addr.arpa.	0	IN	CNAME	129.128-191.85.60.195.in-addr.arpa.
+130.85.60.195.in-addr.arpa.	0	IN	CNAME	130.128-191.85.60.195.in-addr.arpa.
+131.85.60.195.in-addr.arpa.	0	IN	CNAME	131.128-191.85.60.195.in-addr.arpa.
+132.85.60.195.in-addr.arpa.	0	IN	CNAME	132.128-191.85.60.195.in-addr.arpa.
+133.85.60.195.in-addr.arpa.	0	IN	CNAME	133.128-191.85.60.195.in-addr.arpa.
+134.85.60.195.in-addr.arpa.	0	IN	CNAME	134.128-191.85.60.195.in-addr.arpa.
+135.85.60.195.in-addr.arpa.	0	IN	CNAME	135.128-191.85.60.195.in-addr.arpa.
+136.85.60.195.in-addr.arpa.	0	IN	CNAME	136.128-191.85.60.195.in-addr.arpa.
+137.85.60.195.in-addr.arpa.	0	IN	CNAME	137.128-191.85.60.195.in-addr.arpa.
+138.85.60.195.in-addr.arpa.	0	IN	CNAME	138.128-191.85.60.195.in-addr.arpa.
+139.85.60.195.in-addr.arpa.	0	IN	CNAME	139.128-191.85.60.195.in-addr.arpa.
+140.85.60.195.in-addr.arpa.	0	IN	CNAME	140.128-191.85.60.195.in-addr.arpa.
+141.85.60.195.in-addr.arpa.	0	IN	CNAME	141.128-191.85.60.195.in-addr.arpa.
+142.85.60.195.in-addr.arpa.	0	IN	CNAME	142.128-191.85.60.195.in-addr.arpa.
+143.85.60.195.in-addr.arpa.	0	IN	CNAME	143.128-191.85.60.195.in-addr.arpa.
+144.85.60.195.in-addr.arpa.	0	IN	CNAME	144.128-191.85.60.195.in-addr.arpa.
+145.85.60.195.in-addr.arpa.	0	IN	CNAME	145.128-191.85.60.195.in-addr.arpa.
+146.85.60.195.in-addr.arpa.	0	IN	CNAME	146.128-191.85.60.195.in-addr.arpa.
+147.85.60.195.in-addr.arpa.	0	IN	CNAME	147.128-191.85.60.195.in-addr.arpa.
+148.85.60.195.in-addr.arpa.	0	IN	CNAME	148.128-191.85.60.195.in-addr.arpa.
+149.85.60.195.in-addr.arpa.	0	IN	CNAME	149.128-191.85.60.195.in-addr.arpa.
+150.85.60.195.in-addr.arpa.	0	IN	CNAME	150.128-191.85.60.195.in-addr.arpa.
+151.85.60.195.in-addr.arpa.	0	IN	CNAME	151.128-191.85.60.195.in-addr.arpa.
+152.85.60.195.in-addr.arpa.	0	IN	CNAME	152.128-191.85.60.195.in-addr.arpa.
+153.85.60.195.in-addr.arpa.	0	IN	CNAME	153.128-191.85.60.195.in-addr.arpa.
+154.85.60.195.in-addr.arpa.	0	IN	CNAME	154.128-191.85.60.195.in-addr.arpa.
+155.85.60.195.in-addr.arpa.	0	IN	CNAME	155.128-191.85.60.195.in-addr.arpa.
+156.85.60.195.in-addr.arpa.	0	IN	CNAME	156.128-191.85.60.195.in-addr.arpa.
+157.85.60.195.in-addr.arpa.	0	IN	CNAME	157.128-191.85.60.195.in-addr.arpa.
+158.85.60.195.in-addr.arpa.	0	IN	CNAME	158.128-191.85.60.195.in-addr.arpa.
+159.85.60.195.in-addr.arpa.	0	IN	CNAME	159.128-191.85.60.195.in-addr.arpa.
+160.85.60.195.in-addr.arpa.	0	IN	CNAME	160.128-191.85.60.195.in-addr.arpa.
+161.85.60.195.in-addr.arpa.	0	IN	CNAME	161.128-191.85.60.195.in-addr.arpa.
+162.85.60.195.in-addr.arpa.	0	IN	CNAME	162.128-191.85.60.195.in-addr.arpa.
+163.85.60.195.in-addr.arpa.	0	IN	CNAME	163.128-191.85.60.195.in-addr.arpa.
+164.85.60.195.in-addr.arpa.	0	IN	CNAME	164.128-191.85.60.195.in-addr.arpa.
+165.85.60.195.in-addr.arpa.	0	IN	CNAME	165.128-191.85.60.195.in-addr.arpa.
+166.85.60.195.in-addr.arpa.	0	IN	CNAME	166.128-191.85.60.195.in-addr.arpa.
+167.85.60.195.in-addr.arpa.	0	IN	CNAME	167.128-191.85.60.195.in-addr.arpa.
+168.85.60.195.in-addr.arpa.	0	IN	CNAME	168.128-191.85.60.195.in-addr.arpa.
+169.85.60.195.in-addr.arpa.	0	IN	CNAME	169.128-191.85.60.195.in-addr.arpa.
+170.85.60.195.in-addr.arpa.	0	IN	CNAME	170.128-191.85.60.195.in-addr.arpa.
+171.85.60.195.in-addr.arpa.	0	IN	CNAME	171.128-191.85.60.195.in-addr.arpa.
+172.85.60.195.in-addr.arpa.	0	IN	CNAME	172.128-191.85.60.195.in-addr.arpa.
+173.85.60.195.in-addr.arpa.	0	IN	CNAME	173.128-191.85.60.195.in-addr.arpa.
+174.85.60.195.in-addr.arpa.	0	IN	CNAME	174.128-191.85.60.195.in-addr.arpa.
+175.85.60.195.in-addr.arpa.	0	IN	CNAME	175.128-191.85.60.195.in-addr.arpa.
+176.85.60.195.in-addr.arpa.	0	IN	CNAME	176.128-191.85.60.195.in-addr.arpa.
+177.85.60.195.in-addr.arpa.	0	IN	CNAME	177.128-191.85.60.195.in-addr.arpa.
+178.85.60.195.in-addr.arpa.	0	IN	CNAME	178.128-191.85.60.195.in-addr.arpa.
+179.85.60.195.in-addr.arpa.	0	IN	CNAME	179.128-191.85.60.195.in-addr.arpa.
+180.85.60.195.in-addr.arpa.	0	IN	CNAME	180.128-191.85.60.195.in-addr.arpa.
+181.85.60.195.in-addr.arpa.	0	IN	CNAME	181.128-191.85.60.195.in-addr.arpa.
+182.85.60.195.in-addr.arpa.	0	IN	CNAME	182.128-191.85.60.195.in-addr.arpa.
+183.85.60.195.in-addr.arpa.	0	IN	CNAME	183.128-191.85.60.195.in-addr.arpa.
+184.85.60.195.in-addr.arpa.	0	IN	CNAME	184.128-191.85.60.195.in-addr.arpa.
+185.85.60.195.in-addr.arpa.	0	IN	CNAME	185.128-191.85.60.195.in-addr.arpa.
+186.85.60.195.in-addr.arpa.	0	IN	CNAME	186.128-191.85.60.195.in-addr.arpa.
+187.85.60.195.in-addr.arpa.	0	IN	CNAME	187.128-191.85.60.195.in-addr.arpa.
+188.85.60.195.in-addr.arpa.	0	IN	CNAME	188.128-191.85.60.195.in-addr.arpa.
+189.85.60.195.in-addr.arpa.	0	IN	CNAME	189.128-191.85.60.195.in-addr.arpa.
+190.85.60.195.in-addr.arpa.	0	IN	CNAME	190.128-191.85.60.195.in-addr.arpa.
+191.85.60.195.in-addr.arpa.	0	IN	CNAME	191.128-191.85.60.195.in-addr.arpa.
 192.85.60.195.in-addr.arpa.	0	IN	CNAME	192.192-255.85.60.195.in-addr.arpa.
 192-255.85.60.195.in-addr.arpa.	0	IN	NS	ns.de-cix.net.
 192-255.85.60.195.in-addr.arpa.	0	IN	NS	dns.de-cix.net.
@@ -65794,14 +65860,126 @@
 10.96.195.in-addr.arpa.	0	IN	NS	adns2.drei.at.
 10.96.195.in-addr.arpa.	0	IN	NS	adns3.drei.com.
 10.96.195.in-addr.arpa.	0	IN	NS	adns4.drei.at.
+100.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+100.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+100.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+100.96.195.in-addr.arpa.	0	IN	DS	33767 13 2 cea98f73fcbfd4113923802b10216c1b818874365c21d3dd2f3366aaebcdbb1c
+101.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+101.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+101.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+101.96.195.in-addr.arpa.	0	IN	DS	23979 13 2 485fd130186099bd2488ddeb1758ad001040b136762246224263be2c0251a07f
+102.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+102.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+102.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+102.96.195.in-addr.arpa.	0	IN	DS	29279 13 2 721b68fab7505908aac9bf683e1c8fc71948ee83b678ec21481ba1bb778f275d
+103.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+103.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+103.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+103.96.195.in-addr.arpa.	0	IN	DS	61333 13 2 de6fcf814c3a86f55ea64ac7f0e060ae8879ceb0faf84e57c5d793ce0f49bb3e
+104.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+104.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+104.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+104.96.195.in-addr.arpa.	0	IN	DS	33110 13 2 de3c99c0ca41820d65f7aad61b6bcbdebcb62dd8eaa30730bf6901445c18ea0e
+105.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+105.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+105.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+105.96.195.in-addr.arpa.	0	IN	DS	6232 13 2 ed43c7ecfb2d8716b53cbe0367f565228fe0257e97ce19323fd730c66285de5b
+106.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+106.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+106.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+106.96.195.in-addr.arpa.	0	IN	DS	63361 13 2 85e9b71bb4bdcf412b4b9efa21510096934a319a3c86a4d802e152ed46431594
+107.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+107.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+107.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+107.96.195.in-addr.arpa.	0	IN	DS	20677 13 2 428e4bb17fd8489af61e4d9be98e90a9b09c748d011491045b5859aed17611fd
+108.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+108.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+108.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+108.96.195.in-addr.arpa.	0	IN	DS	16094 13 2 545dad91cf8ea01ddb37b2ac74278766a3a1bd40f8bb1ac80a9a0ac079474f29
+109.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+109.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+109.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+109.96.195.in-addr.arpa.	0	IN	DS	5298 13 2 7ccca4a8bcc34119999db96799d561863231aed4a3309a48090d97ee69b11e35
 11.96.195.in-addr.arpa.	0	IN	NS	adns1.drei.com.
 11.96.195.in-addr.arpa.	0	IN	NS	adns2.drei.at.
 11.96.195.in-addr.arpa.	0	IN	NS	adns3.drei.com.
 11.96.195.in-addr.arpa.	0	IN	NS	adns4.drei.at.
+110.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+110.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+110.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+110.96.195.in-addr.arpa.	0	IN	DS	57017 13 2 474bec466048b4f937fae1da6481f05e06c0b61c80d057cc8c5350cb93aec17a
+111.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+111.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+111.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+111.96.195.in-addr.arpa.	0	IN	DS	22703 13 2 1c600143c5191eae1a830a234248d1a10c804dc0ec5980b4ac1c6349689e965a
+112.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+112.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+112.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+112.96.195.in-addr.arpa.	0	IN	DS	29754 13 2 aa53321756724f0fdf0a9ca81d231a475d7541075e01a807e3eafe125d42c788
+113.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+113.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+113.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+113.96.195.in-addr.arpa.	0	IN	DS	30660 13 2 40b0cfc0473bd459b941ce2242fb7b4c9c96b87ed50adbf595f688443ccaa385
+114.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+114.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+114.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+114.96.195.in-addr.arpa.	0	IN	DS	21325 13 2 ee950876d7fff2aced663992aa03a28ed68da8230310be15c7120c9f5a541e2a
+115.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+115.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+115.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+115.96.195.in-addr.arpa.	0	IN	DS	44622 13 2 122dc4333cbff01d8e55416d9f8d67790f328d986f9d283f6956799054ea3a05
+116.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+116.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+116.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+116.96.195.in-addr.arpa.	0	IN	DS	63547 13 2 1f6ca176fa71da59f081441613676599718cf68cf6f94bc37802c21f45b0a65e
+117.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+117.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+117.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+117.96.195.in-addr.arpa.	0	IN	DS	4465 13 2 f69a25a15bf96d645648e7a8e2ef75a3546799127f4d9144c041b51677fd6f7c
+118.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+118.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+118.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+118.96.195.in-addr.arpa.	0	IN	DS	62982 13 2 dcb36b765c4c89571e332d56c626071e69b12244adec228f9cd5db4940dd6767
+119.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+119.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+119.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+119.96.195.in-addr.arpa.	0	IN	DS	24886 13 2 5687f1120482ad513b86c855801a5256b8edade4e28ce1c0d5666a43ce43e9ae
 12.96.195.in-addr.arpa.	0	IN	NS	adns1.drei.com.
 12.96.195.in-addr.arpa.	0	IN	NS	adns2.drei.at.
 12.96.195.in-addr.arpa.	0	IN	NS	adns3.drei.com.
 12.96.195.in-addr.arpa.	0	IN	NS	adns4.drei.at.
+120.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+120.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+120.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+120.96.195.in-addr.arpa.	0	IN	DS	27641 13 2 159790fe2af521671a9847d5828a51f957056a2a70e75ea6f16665286a1ec117
+121.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+121.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+121.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+121.96.195.in-addr.arpa.	0	IN	DS	33810 13 2 9f43f068f39fe0708e19e63c3775ef58c4bbd9cf9497b376633cfc53111d266b
+122.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+122.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+122.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+122.96.195.in-addr.arpa.	0	IN	DS	13947 13 2 59285913e2082a6d937123900559d8dadadf7c2d280e6fc27dac7262a09bfc06
+123.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+123.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+123.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+123.96.195.in-addr.arpa.	0	IN	DS	29264 13 2 86efc004b73064d09e4a3aff375bb838fd10136304b2a5eee970046f423ef97f
+124.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+124.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+124.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+124.96.195.in-addr.arpa.	0	IN	DS	20025 13 2 67107f52250c0599923494d0e74608852fdbd665342b5f124aa1d66aeeb33682
+125.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+125.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+125.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+125.96.195.in-addr.arpa.	0	IN	DS	60426 13 2 337797dcd23506e951dd1ca62bd728bdda4f0b8443f07438e5015749c0282d7a
+126.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+126.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+126.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+126.96.195.in-addr.arpa.	0	IN	DS	20939 13 2 15e652ff029f04ff181f6c94432020f860b5962997ccd0ded20a386506f33478
+127.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+127.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+127.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+127.96.195.in-addr.arpa.	0	IN	DS	62705 13 2 4e0e98aea2164da40111e893321d120bfda943f9a0f4adf56b34df8955ddac2f
 128.96.195.in-addr.arpa.	0	IN	NS	rns1.kubit.cloud.
 128.96.195.in-addr.arpa.	0	IN	NS	rns2.kubit.cloud.
 13.96.195.in-addr.arpa.	0	IN	NS	adns1.drei.com.
@@ -66222,6 +66400,22 @@
 94.96.195.in-addr.arpa.	0	IN	NS	dns1.mtu.ru.
 95.96.195.in-addr.arpa.	0	IN	NS	dns0.mtu.ru.
 95.96.195.in-addr.arpa.	0	IN	NS	dns1.mtu.ru.
+96.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+96.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+96.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+96.96.195.in-addr.arpa.	0	IN	DS	30347 13 2 e4b7725e67515bfc2c734e53be6e0c6c5efdc80e62dbe7b74c9d9139b483adcc
+97.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+97.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+97.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+97.96.195.in-addr.arpa.	0	IN	DS	31285 13 2 ba45117a388c1216d86168b0c42004826681033cf1c3e37f516d73449c237c96
+98.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+98.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+98.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+98.96.195.in-addr.arpa.	0	IN	DS	33836 13 2 3d4fbdb0c33ee01fb011a1264e03bc6e69dd54999ee17dcc6522d7841cabb04c
+99.96.195.in-addr.arpa.	0	IN	NS	ns1.dnszones.eu.
+99.96.195.in-addr.arpa.	0	IN	NS	ns2.dnszones.nl.
+99.96.195.in-addr.arpa.	0	IN	NS	ns3.dnszones.be.
+99.96.195.in-addr.arpa.	0	IN	DS	13719 13 2 7fc878088e7162228888d0b0da5a3cf6c6ceb25872fc6145e952ed75bc493681
 0.97.195.in-addr.arpa.	0	IN	NS	ns0.hol.gr.
 0.97.195.in-addr.arpa.	0	IN	NS	ns1.hol.gr.
 0.97.195.in-addr.arpa.	0	IN	NS	ns2.hol.gr.
