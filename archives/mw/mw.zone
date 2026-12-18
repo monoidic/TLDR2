@@ -5190,8 +5190,10 @@ rollsroyce.mw.	0	IN	NS	dns31.register.com.
 rollsroyce.mw.	0	IN	NS	dns32.register.com.
 rop.mw.	0	IN	NS	proxy2.africa-online.net.
 rop.mw.	0	IN	NS	proxy3.africa-online.net.
-routeafrica.mw.	0	IN	NS	ns1.radns.net.
-routeafrica.mw.	0	IN	NS	ns2.radns.net.
+routeafrica.mw.	0	IN	NS	ns1.routeafrica.mw.
+routeafrica.mw.	0	IN	NS	ns2.routeafrica.mw.
+ns1.routeafrica.mw.	0	IN	A	144.208.126.23
+ns2.routeafrica.mw.	0	IN	A	144.208.126.195
 rpp.mw.	0	IN	NS	proxy2.africa-online.net.
 rpp.mw.	0	IN	NS	proxy3.africa-online.net.
 rsv.mw.	0	IN	NS	bob.ns.cloudflare.com.
