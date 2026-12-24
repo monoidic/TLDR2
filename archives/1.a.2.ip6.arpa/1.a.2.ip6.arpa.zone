@@ -3045,6 +3045,8 @@ a.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	DS	46648 13 2 feffc3aa7b59c480aacc56d129bb402a5
 a.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	DS	46648 13 4 6930ca24a7b4cddd73bb41a7a4afac6c62c2eb79e783bc5bd993f49508ea70082a050f0e3278a5734191301566139736
 b.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns1.volunia.eu.
 b.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns2.volunia.eu.
+e.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	glen.ns.cloudflare.com.
+e.0.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	savanna.ns.cloudflare.com.
 1.0.0.0.1.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns1.greathost.ro.
 1.0.0.0.1.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns2.greathost.ro.
 5.0.1.8.a.f.0.1.a.2.ip6.arpa.	0	IN	NS	ns1.shumaikun0716.top.
@@ -10799,6 +10801,8 @@ e.2.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns01-nl1.as218429.net.
 6.8.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns1.comatit.de.
 6.8.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns2.comatit.de.
 6.8.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	DS	14452 13 2 caa0d2a37ef5deca955f57895dbae682f3cfe9a4f9a7091c9aac9a95cf0b3d5a
+f.8.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	alex.ns.cloudflare.com.
+f.8.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	sandy.ns.cloudflare.com.
 a.a.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns.ru.v6.i6p.ovh.
 a.a.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns.ru.i6p.ovh.
 a.a.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns.se.v6.i6p.ovh.
@@ -10835,14 +10839,10 @@ e.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns3.mw-ns.de.
 e.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns4.mw-ns.de.
 1.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	nyx.ns2.noah1.network.
 1.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	poseidon.ns3.noah1.network.
-5.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns01.yanismediagroup.de.
-5.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns02.yanismediagroup.de.
-5.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns03.yanismediagroup.de.
-5.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns04.yanismediagroup.de.
-6.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns01.yanismediagroup.de.
-6.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns02.yanismediagroup.de.
-6.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns03.yanismediagroup.de.
-6.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns04.yanismediagroup.de.
+5.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns1.tmw.global.
+5.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns2.tmw.global.
+6.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns1.tmw.global.
+6.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns2.tmw.global.
 5.c.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns1.as218338.eepyinsi.de.
 5.c.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns2.as218338.eepyinsi.de.
 5.c.f.e.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns3.as218338.eepyinsi.de.
@@ -10924,10 +10924,8 @@ c.0.7.f.3.8.5.7.4.1.a.2.ip6.arpa.	0	IN	DS	2371 13 2 7fd208121e58b41a0e571a77dc28
 4.4.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ubdel.lakenetworks.it.
 7.4.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	mia.ns.cloudflare.com.
 7.4.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	corey.ns.cloudflare.com.
-5.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns01.yanismediagroup.de.
-5.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns02.yanismediagroup.de.
-5.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns03.yanismediagroup.de.
-5.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	dns04.yanismediagroup.de.
+5.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns1.tmw.global.
+5.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	ns2.tmw.global.
 0.6.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	leah.ns.cloudflare.com.
 0.6.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	phil.ns.cloudflare.com.
 0.6.6.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	rafe.ns.cloudflare.com.
