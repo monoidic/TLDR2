@@ -41,8 +41,6 @@ ps.	0	IN	NS	ps-ns.anycast.pch.net.
 123domain.ps.	0	IN	NS	ns2-eu.123ns.de.
 123domain.ps.	0	IN	NS	ns3-eu.123ns.eu.
 123domain.ps.	0	IN	NS	ns4-eu.123ns.de.
-12twelve.ps.	0	IN	NS	ns1-dolphin.dl-cms.com.
-12twelve.ps.	0	IN	NS	ns2-dolphin.dl-cms.com.
 16888.ps.	0	IN	NS	ns1.netsto.net.
 16888.ps.	0	IN	NS	ns2.netsto.net.
 17db.ps.	0	IN	NS	wanda.ns.cloudflare.com.
@@ -1459,8 +1457,8 @@ aljaber.ps.	0	IN	NS	ns6235.hostgator.com.
 aljaber.ps.	0	IN	NS	ns6236.hostgator.com.
 aljaber-contracting.ps.	0	IN	NS	aster.dns-parking.com.
 aljaber-contracting.ps.	0	IN	NS	helios.dns-parking.com.
-aljaberelec.ps.	0	IN	NS	hosting01.mada.ps.
-aljaberelec.ps.	0	IN	NS	hosting02.mada.ps.
+aljaberelec.ps.	0	IN	NS	ns1.aljaberelec.ps.
+ns1.aljaberelec.ps.	0	IN	A	46.253.93.130
 aljalboni.ps.	0	IN	NS	cdns1.hadara.ps.
 aljalboni.ps.	0	IN	NS	cdns2.hadara.ps.
 aljaleel.ps.	0	IN	NS	rudy.ns.cloudflare.com.
@@ -2154,8 +2152,6 @@ alzaraon.ps.	0	IN	NS	hosting01.mada.ps.
 alzaraon.ps.	0	IN	NS	hosting02.mada.ps.
 alzawyah.ps.	0	IN	NS	ns1.dawaer.cloud.
 alzawyah.ps.	0	IN	NS	ns2.dawaer.cloud.
-alzreiqytools.ps.	0	IN	NS	donna.ns.cloudflare.com.
-alzreiqytools.ps.	0	IN	NS	alexis.ns.cloudflare.com.
 alzubilaw.ps.	0	IN	NS	cdns1.hadara.ps.
 alzubilaw.ps.	0	IN	NS	cdns2.hadara.ps.
 amaar.ps.	0	IN	NS	ines.ns.cloudflare.com.
@@ -3884,6 +3880,8 @@ bigfashion.ps.	0	IN	NS	ns2.ttawor.com.
 bigfoot.ps.	0	IN	NS	ns1.101domain.com.
 bigfoot.ps.	0	IN	NS	ns2.101domain.com.
 bigfoot.ps.	0	IN	NS	ns5.101domain.com.
+bigshop.ps.	0	IN	NS	ns1-lion.dl-cms.com.
+bigshop.ps.	0	IN	NS	ns2-lion.dl-cms.com.
 bigstore.ps.	0	IN	NS	ns1.injazatcloud.ps.
 bigstore.ps.	0	IN	NS	ns2.injazatcloud.ps.
 bikeparts.ps.	0	IN	NS	ns1.hetacloud.top.
@@ -4176,6 +4174,8 @@ bold.ps.	0	IN	NS	ns1.majditaha.com.
 bold.ps.	0	IN	NS	ns2.majditaha.com.
 boldmen.ps.	0	IN	NS	ns1.vercel-dns.com.
 boldmen.ps.	0	IN	NS	ns2.vercel-dns.com.
+bolisa.ps.	0	IN	NS	ns3.servconfig.com.
+bolisa.ps.	0	IN	NS	ns4.servconfig.com.
 bolt.ps.	0	IN	NS	ns1.markmonitor.com.
 bolt.ps.	0	IN	NS	ns2.markmonitor.com.
 bolt.ps.	0	IN	NS	ns3.markmonitor.com.
@@ -5329,8 +5329,6 @@ creativedesign.ps.	0	IN	NS	ns1.injazatcloud.ps.
 creativedesign.ps.	0	IN	NS	ns2.injazatcloud.ps.
 creativehub.ps.	0	IN	NS	ns1.ttawor.com.
 creativehub.ps.	0	IN	NS	ns2.ttawor.com.
-creativeoceanx.ps.	0	IN	NS	aster.dns-parking.com.
-creativeoceanx.ps.	0	IN	NS	helios.dns-parking.com.
 creatives.ps.	0	IN	NS	lin5.mtcg.com.
 creatives.ps.	0	IN	NS	lin6.mtcg.com.
 creativitylab.ps.	0	IN	NS	ns1.vultr.com.
@@ -6102,6 +6100,8 @@ domaines.ps.	0	IN	NS	dns1.cscdns.net.
 domaines.ps.	0	IN	NS	dns2.cscdns.net.
 domainthenet.ps.	0	IN	NS	ns1.dtnt.info.
 domainthenet.ps.	0	IN	NS	ns2.dtnt.info.
+domavira.ps.	0	IN	NS	ns1.domain.ps.
+domavira.ps.	0	IN	NS	ns2.domain.ps.
 dominos.ps.	0	IN	NS	ns.secured.co.il.
 dominos.ps.	0	IN	NS	ns1.secured.co.il.
 dominospizza.ps.	0	IN	NS	ns.secured.co.il.
@@ -7577,6 +7577,8 @@ flexlinksystems.ps.	0	IN	NS	dns3.zaccodigitaltrustlabs.se.
 flexlinksystems.ps.	0	IN	NS	dns4.zaccodigitaltrustlabs.se.
 fli.ps.	0	IN	NS	mira.ns.cloudflare.com.
 fli.ps.	0	IN	NS	noah.ns.cloudflare.com.
+flicker.ps.	0	IN	NS	clyde.ns.cloudflare.com.
+flicker.ps.	0	IN	NS	ainsley.ns.cloudflare.com.
 flint.ps.	0	IN	NS	lila.ns.cloudflare.com.
 flint.ps.	0	IN	NS	jaxson.ns.cloudflare.com.
 flip.ps.	0	IN	NS	cdns1.hadara.ps.
@@ -9717,8 +9719,6 @@ ilike.ps.	0	IN	NS	cdns1.hadara.ps.
 ilike.ps.	0	IN	NS	cdns2.hadara.ps.
 ilove.ps.	0	IN	NS	cdns1.hadara.ps.
 ilove.ps.	0	IN	NS	cdns2.hadara.ps.
-imaar.ps.	0	IN	NS	ns1.vultr.com.
-imaar.ps.	0	IN	NS	ns2.vultr.com.
 imac.ps.	0	IN	NS	a.ns.apple.com.
 imac.ps.	0	IN	NS	b.ns.apple.com.
 imac.ps.	0	IN	NS	c.ns.apple.com.
@@ -10397,6 +10397,8 @@ jeemjawab.ps.	0	IN	NS	ali.ns.cloudflare.com.
 jeemjawab.ps.	0	IN	NS	watson.ns.cloudflare.com.
 jeep.ps.	0	IN	NS	ns1.provision-servers.com.
 jeep.ps.	0	IN	NS	ns2.provision-servers.com.
+jeepparts.ps.	0	IN	NS	ns1-lion.dl-cms.com.
+jeepparts.ps.	0	IN	NS	ns2-lion.dl-cms.com.
 jeeran.ps.	0	IN	NS	aria.ns.cloudflare.com.
 jeeran.ps.	0	IN	NS	rudy.ns.cloudflare.com.
 jeetawi.ps.	0	IN	NS	ns1-lion.dl-cms.com.
@@ -11174,6 +11176,8 @@ kufrrai.ps.	0	IN	NS	ns1.mongiddesigns.com.
 kufrrai.ps.	0	IN	NS	ns2.mongiddesigns.com.
 kurdilaw.ps.	0	IN	NS	terry.ns.cloudflare.com.
 kurdilaw.ps.	0	IN	NS	tricia.ns.cloudflare.com.
+kurrasa.ps.	0	IN	NS	ns1.domain.ps.
+kurrasa.ps.	0	IN	NS	ns2.domain.ps.
 kursi.ps.	0	IN	NS	ns1.vercel-dns.com.
 kursi.ps.	0	IN	NS	ns2.vercel-dns.com.
 kutla.ps.	0	IN	NS	rachel.ns.cloudflare.com.
@@ -11189,8 +11193,6 @@ l.ps.	0	IN	NS	ns1.markmonitor.com.
 l.ps.	0	IN	NS	ns2.markmonitor.com.
 l.ps.	0	IN	NS	ns3.markmonitor.com.
 l.ps.	0	IN	NS	ns4.markmonitor.com.
-la2ta.ps.	0	IN	NS	laila.ns.cloudflare.com.
-la2ta.ps.	0	IN	NS	edward.ns.cloudflare.com.
 la3endak.ps.	0	IN	NS	ns1.sederhost.com.
 la3endak.ps.	0	IN	NS	ns2.sederhost.com.
 laam.ps.	0	IN	NS	ns1.injazatcloud.ps.
@@ -11348,6 +11350,8 @@ lastoria.ps.	0	IN	NS	dns3.p09.nsone.net.
 lastoria.ps.	0	IN	NS	dns4.p09.nsone.net.
 latef.ps.	0	IN	NS	ns1-cat.dl-cms.com.
 latef.ps.	0	IN	NS	ns2-cat.dl-cms.com.
+latyen.ps.	0	IN	NS	beth.ns.cloudflare.com.
+latyen.ps.	0	IN	NS	javier.ns.cloudflare.com.
 laufen.ps.	0	IN	NS	ns1.ascio.com.
 laufen.ps.	0	IN	NS	ns2.ascio.com.
 laufen.ps.	0	IN	NS	ns3.ascio.com.
@@ -11597,6 +11601,7 @@ linkpay.ps.	0	IN	NS	dawn.ns.cloudflare.com.
 linkpay.ps.	0	IN	NS	rohin.ns.cloudflare.com.
 linkta.ps.	0	IN	NS	aldo.ns.cloudflare.com.
 linkta.ps.	0	IN	NS	brynne.ns.cloudflare.com.
+linkta.ps.	0	IN	DS	2371 13 2 f144e875005db18849b9aee6e4b58cb596e042c6f07b9177e7c7e8aa86b524d3
 linky.ps.	0	IN	NS	ns1.majditaha.com.
 linky.ps.	0	IN	NS	ns2.majditaha.com.
 lion.ps.	0	IN	NS	beth.ns.cloudflare.com.
@@ -11686,8 +11691,6 @@ loly-shoes.ps.	0	IN	NS	ns1-penguin.dl-cms.com.
 loly-shoes.ps.	0	IN	NS	ns2-penguin.dl-cms.com.
 loma.ps.	0	IN	NS	grant.ns.cloudflare.com.
 loma.ps.	0	IN	NS	sandy.ns.cloudflare.com.
-lomiq.ps.	0	IN	NS	ns1.injazatcloud.ps.
-lomiq.ps.	0	IN	NS	ns2.injazatcloud.ps.
 loo.ps.	0	IN	NS	mira.ns.cloudflare.com.
 loo.ps.	0	IN	NS	noah.ns.cloudflare.com.
 look.ps.	0	IN	NS	dale.ns.cloudflare.com.
@@ -11979,8 +11982,8 @@ magix.ps.	0	IN	NS	ns3.masterweb-ps.com.
 magix.ps.	0	IN	NS	ns4.masterweb-ps.com.
 magma.ps.	0	IN	NS	ns1.101domain.com.
 magma.ps.	0	IN	NS	ns2.101domain.com.
-mah.ps.	0	IN	NS	ns1.yourwebhosting.com.
-mah.ps.	0	IN	NS	ns2.yourwebhosting.com.
+mah.ps.	0	IN	NS	rob.ns.cloudflare.com.
+mah.ps.	0	IN	NS	emma.ns.cloudflare.com.
 mahallak.ps.	0	IN	NS	ns1.vercel-dns.com.
 mahallak.ps.	0	IN	NS	ns2.vercel-dns.com.
 maharaat.ps.	0	IN	NS	cdns1.hadara.ps.
@@ -12167,8 +12170,8 @@ marbellabeauty.ps.	0	IN	NS	maxim.ns.cloudflare.com.
 marbellabeauty.ps.	0	IN	NS	heather.ns.cloudflare.com.
 marcom.ps.	0	IN	NS	ns1.nsresponse.com.
 marcom.ps.	0	IN	NS	ns2.nsresponse.com.
-marda.ps.	0	IN	NS	ns1.sederhost.com.
-marda.ps.	0	IN	NS	ns2.sederhost.com.
+marda.ps.	0	IN	NS	ns1.bluehost.com.
+marda.ps.	0	IN	NS	ns2.bluehost.com.
 mared.ps.	0	IN	NS	ns1.digitalocean.com.
 mared.ps.	0	IN	NS	ns2.digitalocean.com.
 mared.ps.	0	IN	NS	ns3.digitalocean.com.
@@ -13422,8 +13425,8 @@ mrcode.ps.	0	IN	NS	lili.raed.co.
 mrcode.ps.	0	IN	NS	lulu.raed.co.
 mrfm.ps.	0	IN	NS	cdns1.hadara.ps.
 mrfm.ps.	0	IN	NS	cdns2.hadara.ps.
-mrheat.ps.	0	IN	NS	ns1-cat.dl-cms.com.
-mrheat.ps.	0	IN	NS	ns2-cat.dl-cms.com.
+mrheat.ps.	0	IN	NS	cody.ns.cloudflare.com.
+mrheat.ps.	0	IN	NS	rachel.ns.cloudflare.com.
 mric.ps.	0	IN	NS	ns100.nsresponse.com.
 mric.ps.	0	IN	NS	ns101.nsresponse.com.
 mrn.ps.	0	IN	NS	ns1.dns-parking.com.
@@ -13951,6 +13954,8 @@ nesco.ps.	0	IN	NS	hosting01.mada.ps.
 nesco.ps.	0	IN	NS	hosting02.mada.ps.
 nessia.ps.	0	IN	NS	ns1-dolphin.dl-cms.com.
 nessia.ps.	0	IN	NS	ns2-dolphin.dl-cms.com.
+nest.ps.	0	IN	NS	ns1.domain.ps.
+nest.ps.	0	IN	NS	ns2.domain.ps.
 nestfabric.ps.	0	IN	NS	hgns1.hostgator.com.
 nestfabric.ps.	0	IN	NS	hgns2.hostgator.com.
 nestify.ps.	0	IN	NS	ns1.injazatcloud.ps.
@@ -14039,8 +14044,8 @@ newlook.ps.	0	IN	NS	ns1-cat.dl-cms.com.
 newlook.ps.	0	IN	NS	ns2-cat.dl-cms.com.
 newman.ps.	0	IN	NS	vita.ns.cloudflare.com.
 newman.ps.	0	IN	NS	bjorn.ns.cloudflare.com.
-newpal.ps.	0	IN	NS	cass.ns.cloudflare.com.
-newpal.ps.	0	IN	NS	dave.ns.cloudflare.com.
+newpal.ps.	0	IN	NS	cdns1.hadara.ps.
+newpal.ps.	0	IN	NS	cdns2.hadara.ps.
 newsmax.ps.	0	IN	NS	dns1.idp365.net.
 newsmax.ps.	0	IN	NS	dns2.idp365.net.
 newsmax.ps.	0	IN	NS	dns3.idp365.net.
@@ -15092,8 +15097,10 @@ paeep.ps.	0	IN	NS	rose.ns.cloudflare.com.
 paf.ps.	0	IN	NS	ns1.first-ns.de.
 paf.ps.	0	IN	NS	robotns2.second-ns.de.
 paf.ps.	0	IN	NS	robotns3.second-ns.com.
-pafm.ps.	0	IN	NS	ns1.nazzal.cc.
-pafm.ps.	0	IN	NS	ns2.nazzal.cc.
+pafm.ps.	0	IN	NS	ns1.mysecurecloudhost.com.
+pafm.ps.	0	IN	NS	ns2.mysecurecloudhost.com.
+pafm.ps.	0	IN	NS	ns3.mysecurecloudhost.com.
+pafm.ps.	0	IN	NS	ns4.mysecurecloudhost.com.
 pafu.ps.	0	IN	NS	cdns1.hadara.ps.
 pafu.ps.	0	IN	NS	cdns2.hadara.ps.
 pah.ps.	0	IN	NS	dns3.anyservers.com.
@@ -15579,8 +15586,6 @@ panbovine.ps.	0	IN	NS	ns2.brandshelter.de.
 panbovine.ps.	0	IN	NS	ns3.brandshelter.info.
 panbovine.ps.	0	IN	NS	ns4.brandshelter.net.
 panbovine.ps.	0	IN	NS	ns5.brandshelter.us.
-panda.ps.	0	IN	NS	dns1.namecheaphosting.com.
-panda.ps.	0	IN	NS	dns2.namecheaphosting.com.
 pandahome.ps.	0	IN	NS	ns1-penguin.dl-cms.com.
 pandahome.ps.	0	IN	NS	ns2-penguin.dl-cms.com.
 pandamarket.ps.	0	IN	NS	ns1-lion.dl-cms.com.
@@ -16642,8 +16647,6 @@ psnews.ps.	0	IN	NS	kai.ns.cloudflare.com.
 psnews.ps.	0	IN	NS	kristin.ns.cloudflare.com.
 pso.ps.	0	IN	NS	cdns1.hadara.ps.
 pso.ps.	0	IN	NS	cdns2.hadara.ps.
-psop.ps.	0	IN	NS	hermes.dns-parking.com.
-psop.ps.	0	IN	NS	artemis.dns-parking.com.
 pspart.ps.	0	IN	NS	boyd.ns.cloudflare.com.
 pspart.ps.	0	IN	NS	connie.ns.cloudflare.com.
 psps.ps.	0	IN	NS	ns1.watar-st.com.
@@ -16983,8 +16986,8 @@ qurban.ps.	0	IN	NS	cdns1.hadara.ps.
 qurban.ps.	0	IN	NS	cdns2.hadara.ps.
 qushan.ps.	0	IN	NS	sam.ns.cloudflare.com.
 qushan.ps.	0	IN	NS	serena.ns.cloudflare.com.
-qusra.ps.	0	IN	NS	ns1.nazzal.cc.
-qusra.ps.	0	IN	NS	ns2.nazzal.cc.
+qusra.ps.	0	IN	NS	hermes.dns-parking.com.
+qusra.ps.	0	IN	NS	artemis.dns-parking.com.
 qutech.ps.	0	IN	NS	ns183.websitewelcome.com.
 qutech.ps.	0	IN	NS	ns184.websitewelcome.com.
 qutob.ps.	0	IN	NS	arely.ns.cloudflare.com.
@@ -17284,8 +17287,6 @@ redrose.ps.	0	IN	NS	ns1-penguin.dl-cms.com.
 redrose.ps.	0	IN	NS	ns2-penguin.dl-cms.com.
 redtrust.ps.	0	IN	NS	kia.ns.cloudflare.com.
 redtrust.ps.	0	IN	NS	nile.ns.cloudflare.com.
-redzone.ps.	0	IN	NS	ns1.injazatcloud.ps.
-redzone.ps.	0	IN	NS	ns2.injazatcloud.ps.
 reebok.ps.	0	IN	NS	ns-328.awsdns-41.com.
 reebok.ps.	0	IN	NS	ns-857.awsdns-43.net.
 reebok.ps.	0	IN	NS	ns-1463.awsdns-54.org.
@@ -18617,6 +18618,8 @@ shalihati.ps.	0	IN	NS	ns1.injazatcloud.ps.
 shalihati.ps.	0	IN	NS	ns2.injazatcloud.ps.
 sham.ps.	0	IN	NS	ns1.injazatcloud.ps.
 sham.ps.	0	IN	NS	ns2.injazatcloud.ps.
+shamhome.ps.	0	IN	NS	ns1-lion.dl-cms.com.
+shamhome.ps.	0	IN	NS	ns2-lion.dl-cms.com.
 shammarket.ps.	0	IN	NS	cash.ns.cloudflare.com.
 shammarket.ps.	0	IN	NS	stevie.ns.cloudflare.com.
 shammout.ps.	0	IN	NS	ns.start-pal.com.
@@ -18631,8 +18634,6 @@ shams.ps.	0	IN	NS	ns1.vultr.com.
 shams.ps.	0	IN	NS	ns2.vultr.com.
 shams-shop.ps.	0	IN	NS	ns1-cat.dl-cms.com.
 shams-shop.ps.	0	IN	NS	ns2-cat.dl-cms.com.
-shamsasham.ps.	0	IN	NS	ns1-dolphin.dl-cms.com.
-shamsasham.ps.	0	IN	NS	ns2-dolphin.dl-cms.com.
 shamsbtq.ps.	0	IN	NS	ns1-cat.dl-cms.com.
 shamsbtq.ps.	0	IN	NS	ns2-cat.dl-cms.com.
 shamstuffaha.ps.	0	IN	NS	ns1.injazatcloud.ps.
@@ -19347,10 +19348,6 @@ soufan.ps.	0	IN	NS	vita.ns.cloudflare.com.
 soufan.ps.	0	IN	NS	bjorn.ns.cloudflare.com.
 souk.ps.	0	IN	NS	faye.ns.cloudflare.com.
 souk.ps.	0	IN	NS	braden.ns.cloudflare.com.
-soul.ps.	0	IN	NS	ns-212.awsdns-26.com.
-soul.ps.	0	IN	NS	ns-985.awsdns-59.net.
-soul.ps.	0	IN	NS	ns-1530.awsdns-63.org.
-soul.ps.	0	IN	NS	ns-1664.awsdns-16.co.uk.
 soularie.ps.	0	IN	NS	ns1.inmotionhosting.com.
 soularie.ps.	0	IN	NS	ns2.inmotionhosting.com.
 soulcoffee.ps.	0	IN	NS	ns1.injazatcloud.ps.
@@ -20438,8 +20435,6 @@ techroom.ps.	0	IN	NS	ns1.vercel-dns.com.
 techroom.ps.	0	IN	NS	ns2.vercel-dns.com.
 techstart.ps.	0	IN	NS	ben.ns.cloudflare.com.
 techstart.ps.	0	IN	NS	maria.ns.cloudflare.com.
-techup.ps.	0	IN	NS	ns1-estore.dns-supercode.com.
-techup.ps.	0	IN	NS	ns2-estore.dns-supercode.com.
 techzone.ps.	0	IN	NS	gabe.ns.cloudflare.com.
 techzone.ps.	0	IN	NS	lucy.ns.cloudflare.com.
 tecno-pal.ps.	0	IN	NS	cdns1.hadara.ps.
@@ -20454,8 +20449,8 @@ teison.ps.	0	IN	NS	gwen.ns.cloudflare.com.
 teison.ps.	0	IN	NS	lars.ns.cloudflare.com.
 tejara.ps.	0	IN	NS	ken.ns.cloudflare.com.
 tejara.ps.	0	IN	NS	kiki.ns.cloudflare.com.
-telal.ps.	0	IN	NS	ns1.domain.ps.
-telal.ps.	0	IN	NS	ns2.domain.ps.
+telal.ps.	0	IN	NS	gracie.ns.cloudflare.com.
+telal.ps.	0	IN	NS	damiete.ns.cloudflare.com.
 telecominpalestine.ps.	0	IN	NS	ns.paltel.net.
 telecominpalestine.ps.	0	IN	NS	dns.paltel.net.
 telecominpalestine.ps.	0	IN	NS	gns.paltel.net.
@@ -20532,6 +20527,8 @@ teva.ps.	0	IN	NS	ns4.tevapharm.com.
 teva.ps.	0	IN	NS	ns5.tevapharm.com.
 textilepal.ps.	0	IN	NS	ns1.blue.me.
 textilepal.ps.	0	IN	NS	ns2.blue.me.
+tfas.ps.	0	IN	NS	ns1.injazatcloud.ps.
+tfas.ps.	0	IN	NS	ns2.injazatcloud.ps.
 tgc.ps.	0	IN	NS	ns14.wixdns.net.
 tgc.ps.	0	IN	NS	ns15.wixdns.net.
 tgmpanel.ps.	0	IN	NS	ns1.netim.net.
@@ -20962,6 +20959,8 @@ trendcart.ps.	0	IN	NS	cosmin.ns.cloudflare.com.
 trendcart.ps.	0	IN	NS	surina.ns.cloudflare.com.
 trenddar.ps.	0	IN	NS	ns1-cat.dl-cms.com.
 trenddar.ps.	0	IN	NS	ns2-cat.dl-cms.com.
+trende.ps.	0	IN	NS	ns1.injazatcloud.ps.
+trende.ps.	0	IN	NS	ns2.injazatcloud.ps.
 trendlogistics.ps.	0	IN	NS	ns1.bluehost.com.
 trendlogistics.ps.	0	IN	NS	ns2.bluehost.com.
 trendoo.ps.	0	IN	NS	dns1.gthosts.com.
@@ -21601,8 +21600,8 @@ vexaerp.ps.	0	IN	NS	ns2.contabo.net.
 vexaerp.ps.	0	IN	NS	ns3.contabo.net.
 vexo.ps.	0	IN	NS	ns1.injazatcloud.ps.
 vexo.ps.	0	IN	NS	ns2.injazatcloud.ps.
-veyra.ps.	0	IN	NS	ns1.domain.ps.
-veyra.ps.	0	IN	NS	ns2.domain.ps.
+veyra.ps.	0	IN	NS	hazel.ns.cloudflare.com.
+veyra.ps.	0	IN	NS	mario.ns.cloudflare.com.
 viagra.ps.	0	IN	NS	ns-439.awsdns-54.com.
 viagra.ps.	0	IN	NS	ns-845.awsdns-41.net.
 viagra.ps.	0	IN	NS	ns-1399.awsdns-46.org.

@@ -1333,19 +1333,15 @@ a.0.0.0.0.c.c.4.0.1.a.2.ip6.arpa.	0	IN	DS	53669 13 1 c407581c89fd1f7c88a50936679
 2.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any1.zg-ns.net.
 3.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any0.zg-ns.ch.
 3.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any1.zg-ns.net.
-4.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	a.zg-ns.ch.
-4.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	a.zg-ns.net.
-4.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	b.zg-ns.ch.
-4.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	b.zg-ns.net.
+4.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any0.zg-ns.ch.
+4.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any1.zg-ns.net.
 4.4.2.8.0.1.a.2.ip6.arpa.	0	IN	DS	13079 13 2 e28b77b97212a5062cf9d5c1f18e0dae2c843f5d94963c715497efed5b853643
 5.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any0.zg-ns.ch.
 5.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any1.zg-ns.net.
 6.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any0.zg-ns.ch.
 6.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any1.zg-ns.net.
-7.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	a.zg-ns.ch.
-7.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	a.zg-ns.net.
-7.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	b.zg-ns.ch.
-7.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	b.zg-ns.net.
+7.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any0.zg-ns.ch.
+7.4.2.8.0.1.a.2.ip6.arpa.	0	IN	NS	any1.zg-ns.net.
 7.4.2.8.0.1.a.2.ip6.arpa.	0	IN	DS	53304 13 2 ee169a66cbdc4f53b357efd99a3a08302420fde8d609158c45a915c11db94032
 0.0.4.8.0.1.a.2.ip6.arpa.	0	IN	NS	ns1.netflash.com.cy.
 0.0.4.8.0.1.a.2.ip6.arpa.	0	IN	NS	ns2.netflash.com.cy.
@@ -4139,6 +4135,9 @@ f.f.f.f.0.4.0.8.1.1.a.2.ip6.arpa.	0	IN	NS	automatix.dnsspot.de.
 7.4.a.c.1.1.a.2.ip6.arpa.	0	IN	NS	ns1.fiord.net.
 7.4.a.c.1.1.a.2.ip6.arpa.	0	IN	NS	ns2.fiord.net.
 7.4.a.c.1.1.a.2.ip6.arpa.	0	IN	NS	ns3.fiord.net.
+1.0.0.8.a.c.1.1.a.2.ip6.arpa.	0	IN	NS	ns1.coreroute.de.
+1.0.0.8.a.c.1.1.a.2.ip6.arpa.	0	IN	NS	ns2.coreroute.de.
+1.0.0.8.a.c.1.1.a.2.ip6.arpa.	0	IN	NS	ns3.coreroute.de.
 0.8.c.c.1.1.a.2.ip6.arpa.	0	IN	NS	ns1.northerndata.tech.
 0.8.c.c.1.1.a.2.ip6.arpa.	0	IN	NS	ns2.northerndata.tech.
 1.8.c.c.1.1.a.2.ip6.arpa.	0	IN	NS	ns1.northerndata.tech.
@@ -4400,8 +4399,6 @@ d.a.e.d.7.8.4.e.1.1.a.2.ip6.arpa.	0	IN	NS	ns4.as212568.net.
 1.8.e.f.1.1.a.2.ip6.arpa.	0	IN	NS	anyone.fab.network.
 7.8.e.f.1.1.a.2.ip6.arpa.	0	IN	NS	ns.fab.network.
 7.8.e.f.1.1.a.2.ip6.arpa.	0	IN	NS	anyone.fab.network.
-0.0.0.0.0.0.f.f.1.1.a.2.ip6.arpa.	0	IN	NS	dns10.puq.pl.
-0.0.0.0.0.0.f.f.1.1.a.2.ip6.arpa.	0	IN	NS	dns20.puq.pl.
 0.8.3.0.2.1.a.2.ip6.arpa.	0	IN	NS	ns3.scconline.nl.
 0.8.3.0.2.1.a.2.ip6.arpa.	0	IN	NS	ns5.scconline.nl.
 1.8.3.0.2.1.a.2.ip6.arpa.	0	IN	NS	ns3.scconline.nl.
@@ -11053,6 +11050,8 @@ f.6.8.5.7.4.1.a.2.ip6.arpa.	0	IN	NS	enhydra.auth.dns.hb-bkbn.net.
 0.0.9.8.4.1.a.2.ip6.arpa.	0	IN	NS	dns2.optikabel.pl.
 0.0.b.8.4.1.a.2.ip6.arpa.	0	IN	NS	ns1.quicksrv.io.
 0.0.b.8.4.1.a.2.ip6.arpa.	0	IN	NS	ns2.quicksrv.io.
+0.0.d.8.4.1.a.2.ip6.arpa.	0	IN	NS	melina.ns.cloudflare.com.
+0.0.d.8.4.1.a.2.ip6.arpa.	0	IN	NS	yadiel.ns.cloudflare.com.
 0.8.d.8.4.1.a.2.ip6.arpa.	0	IN	NS	ns.informatik.uni-bremen.de.
 0.8.d.8.4.1.a.2.ip6.arpa.	0	IN	NS	ines.zfn.uni-bremen.de.
 0.8.d.8.4.1.a.2.ip6.arpa.	0	IN	NS	dns-2.dfn.de.
