@@ -256,8 +256,8 @@ e.f.c.f.f.f.8.a.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	secondary007.dtag.net.
 0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.rasnet.ru.
 8.0.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	ns.rasnet.ru.
 8.0.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.rasnet.ru.
-0.c.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	ns1.kt-net.at.
-0.c.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	ns2.kt-net.at.
+0.c.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	sec1.kt-net.at.
+0.c.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	sec2.kt-net.net.
 8.c.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	ns-cloud-d1.googledomains.com.
 8.c.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	ns-cloud-d2.googledomains.com.
 8.c.d.0.0.0.a.2.ip6.arpa.	0	IN	NS	ns-cloud-d3.googledomains.com.
@@ -155824,6 +155824,8 @@ b.0.4.9.e.d.0.a.2.ip6.arpa.	0	IN	NS	dns2.begasoft.net.
 0.0.0.0.2.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns-814.awsdns-37.net.
 0.0.0.0.2.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns-1282.awsdns-32.org.
 0.0.0.0.2.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns-1717.awsdns-22.co.uk.
+0.0.0.0.3.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	dns01.as206987.net.
+0.0.0.0.3.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	dns02.as206987.net.
 0.0.0.6.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns0.vinehost.net.
 0.0.0.6.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns1.vinehost.net.
 0.0.0.6.0.9.f.d.0.a.2.ip6.arpa.	0	IN	NS	ns2.vinehost.net.
@@ -157729,8 +157731,6 @@ d.1.0.0.c.7.9.e.0.a.2.ip6.arpa.	0	IN	NS	ns5.214701.xyz.
 2.0.0.0.2.f.2.0.0.c.7.9.e.0.a.2.ip6.arpa.	0	IN	NS	ns10.we-cloud.de.
 0.3.3.0.0.c.7.9.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.taterli.com.
 0.3.3.0.0.c.7.9.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.taterli.com.
-2.3.3.0.0.c.7.9.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.taterli.com.
-2.3.3.0.0.c.7.9.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.taterli.com.
 6.6.3.0.0.c.7.9.e.0.a.2.ip6.arpa.	0	IN	NS	ns.it-junior.fr.
 6.6.3.0.0.c.7.9.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.it-junior.fr.
 0.0.8.6.3.0.0.c.7.9.e.0.a.2.ip6.arpa.	0	IN	NS	maciej.ns.cloudflare.com.
@@ -159603,6 +159603,10 @@ f.b.8.2.7.0.1.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.stoneapp.net.
 7.8.8.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.senat.fr.
 7.8.8.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns5.senat.fr.
 7.8.8.b.e.0.a.2.ip6.arpa.	0	IN	DS	52659 13 2 eee57fb8188832ee7518ed7d88d5d042b7650daaa7eafacaa7b6bacf413c9e6e
+1.0.0.c.9.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.skypass.tech.
+1.0.0.c.9.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.skypass.tech.
+2.0.0.c.9.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.skypass.tech.
+2.0.0.c.9.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.skypass.tech.
 0.4.a.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.sv-telecom.net.
 0.4.a.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.sv-telecom.net.
 1.4.a.b.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.sv-telecom.net.
@@ -159959,8 +159963,6 @@ a.0.0.0.0.8.b.c.e.0.a.2.ip6.arpa.	0	IN	NS	ns4.fast-ns.de.
 1.0.0.0.4.0.6.d.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.h2.nexus.
 0.0.8.d.e.0.a.2.ip6.arpa.	0	IN	NS	ns-429.awsdns-53.com.
 0.0.8.d.e.0.a.2.ip6.arpa.	0	IN	NS	ns-764.awsdns-31.net.
-0.4.a.d.0.4.a.d.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.taterli.com.
-0.4.a.d.0.4.a.d.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.taterli.com.
 0.c.b.d.e.0.a.2.ip6.arpa.	0	IN	NS	ns1.denic.de.
 0.c.b.d.e.0.a.2.ip6.arpa.	0	IN	NS	ns2.denic.de.
 0.c.b.d.e.0.a.2.ip6.arpa.	0	IN	NS	ns3.denic.de.
@@ -161366,8 +161368,6 @@ f.a.a.7.0.7.5.f.0.a.2.ip6.arpa.	0	IN	NS	ns2.geo.ndns.it.
 9.b.a.7.0.7.5.f.0.a.2.ip6.arpa.	0	IN	NS	ns03.rltx.net.
 d.b.a.7.0.7.5.f.0.a.2.ip6.arpa.	0	IN	NS	ns1.hsys.eu.
 d.b.a.7.0.7.5.f.0.a.2.ip6.arpa.	0	IN	NS	ns2.hsys.eu.
-e.b.a.7.0.7.5.f.0.a.2.ip6.arpa.	0	IN	NS	ns1.geekn.net.
-e.b.a.7.0.7.5.f.0.a.2.ip6.arpa.	0	IN	NS	ns2.geekn.net.
 0.f.b.a.7.0.7.5.f.0.a.2.ip6.arpa.	0	IN	NS	ns1.afraid.org.
 0.f.b.a.7.0.7.5.f.0.a.2.ip6.arpa.	0	IN	NS	ns2.afraid.org.
 0.c.a.7.0.7.5.f.0.a.2.ip6.arpa.	0	IN	NS	dns.gtdev.org.
