@@ -132029,6 +132029,14 @@ f.0.0.0.0.8.d.3.6.0.a.2.ip6.arpa.	0	IN	NS	ns2.nl.hostsailor.com.
 7.0.6.4.6.0.a.2.ip6.arpa.	0	IN	DS	63419 8 2 6338e313a5963980ded7f014a3a88563fcd74300d4fda1d2a088ef36af5d1653
 f.c.0.0.0.c.6.4.6.0.a.2.ip6.arpa.	0	IN	NS	ns1.theconditiononline.com.
 f.c.0.0.0.c.6.4.6.0.a.2.ip6.arpa.	0	IN	NS	ns2.theconditiononline.com.
+4.0.0.0.7.4.6.0.a.2.ip6.arpa.	0	IN	NS	fries.fxdns.net.
+4.0.0.0.7.4.6.0.a.2.ip6.arpa.	0	IN	NS	pizza.fxdns.net.
+5.0.0.0.7.4.6.0.a.2.ip6.arpa.	0	IN	NS	fries.fxdns.net.
+5.0.0.0.7.4.6.0.a.2.ip6.arpa.	0	IN	NS	pizza.fxdns.net.
+6.0.0.0.7.4.6.0.a.2.ip6.arpa.	0	IN	NS	fries.fxdns.net.
+6.0.0.0.7.4.6.0.a.2.ip6.arpa.	0	IN	NS	pizza.fxdns.net.
+7.0.0.0.7.4.6.0.a.2.ip6.arpa.	0	IN	NS	fries.fxdns.net.
+7.0.0.0.7.4.6.0.a.2.ip6.arpa.	0	IN	NS	pizza.fxdns.net.
 0.8.8.4.6.0.a.2.ip6.arpa.	0	IN	NS	ns1.internet-measurement.com.
 0.8.8.4.6.0.a.2.ip6.arpa.	0	IN	NS	ns2.internet-measurement.com.
 1.8.8.4.6.0.a.2.ip6.arpa.	0	IN	NS	ns1.internet-measurement.com.
@@ -140824,6 +140832,10 @@ b.4.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver04.eu.
 0.7.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver02.eu.
 0.7.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver03.eu.
 0.7.0.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver04.eu.
+1.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver01.eu.
+1.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver02.eu.
+1.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver03.eu.
+1.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver04.eu.
 2.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver01.eu.
 2.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver02.eu.
 2.0.f.3.9.0.a.2.ip6.arpa.	0	IN	NS	nameserver03.eu.
@@ -151118,22 +151130,9 @@ c.4.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	sasha.ns.cloudflare.com.
 0.2.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns3.tiekoetter.net.
 0.2.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns4.tiekoetter.net.
 0.2.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	54519 13 2 b0169e70e989dae04f87c65cc5ec524fa32d6561d2999243fff7c67fdc3b6577
-0.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns1.desec.io.
-0.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns2.desec.org.
-0.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	12257 13 2 b60b059b27e6f6e88396444a0939500a6bc2d7cc11f2ee3211d1c6f70b6572ea
-0.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	12257 13 4 7adb11661ab96a0d6100a9676aaafdd996ea4de3af7d38be7b7adef03f9c8851d9032d990c0125126b56a4309988c047
-1.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns1.desec.io.
-1.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns2.desec.org.
-1.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	288 13 2 175b2d74c40182901ad8bd88b1144e8ce36190d3a8a59b77a4f38691da7a7dae
-1.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	288 13 4 91d3d43d6d391f806de4147533cdc84e4ba650dbc33c30489ec5cf52cd45f88566af557bf1aecec580769ec413424053
-2.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns1.desec.io.
-2.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns2.desec.org.
-2.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	9460 13 2 6904409d0fb6d6a993ff8d98e58901baeeb789340ef2c3e91b3b526c51deaa55
-2.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	9460 13 4 afa250755fbdee8a0e97a99d9d3fd090de6d9c12b1d0298ec373d18dbaa064671dfbe7d3f0e1e97790b8e45e3caffdc3
-3.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns1.desec.io.
-3.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns2.desec.org.
-3.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	59500 13 2 40b6f411b8e173dac96f5a1c354242b5bfa67c516d8e25898ae0ed4a042f93f5
-3.5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	59500 13 4 7084463dcf32baac10f8b46398e6fd680067d806114318d811a935f00b5fed7b59a3ddab37a4a1e4df3aed6b2df96a8e
+5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns1.desec.io.
+5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns2.desec.org.
+5.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	DS	21223 13 2 450cf76f910c8a1e84520f0b8a217b547c07d59bf88a7d0f09826417c358279e
 6.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns1.nodescra.pe.
 6.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns2.nodescra.pe.
 6.8.8.0.4.a.9.c.0.a.2.ip6.arpa.	0	IN	NS	ns3.nodescra.pe.
