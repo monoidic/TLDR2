@@ -124921,9 +124921,8 @@ f.f.1.0.0.8.0.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns2.kungalv.net.
 0.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns1.ru-tld.ru.
 0.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns2.ru-tld.ru.
 0.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.ru-tld.ru.
-1.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns1.ru-tld.ru.
-1.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns2.ru-tld.ru.
-1.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.ru-tld.ru.
+1.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	rob.ns.cloudflare.com.
+1.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	alexandra.ns.cloudflare.com.
 2.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns1.ru-tld.ru.
 2.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns2.ru-tld.ru.
 2.0.0.0.0.c.8.8.4.0.a.2.ip6.arpa.	0	IN	NS	ns3.ru-tld.ru.
@@ -130224,6 +130223,27 @@ f.f.0.0.0.c.e.b.5.0.a.2.ip6.arpa.	0	IN	NS	ns2.interwerk.de.
 0.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	defiant.adns.backend.earth.
 0.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	voyager.adns.backend.earth.
 0.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	enterprise.adns.backend.earth.
+1.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	defiant.adns.backend.earth.
+1.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	voyager.adns.backend.earth.
+1.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	enterprise.adns.backend.earth.
+2.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	defiant.adns.backend.earth.
+2.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	voyager.adns.backend.earth.
+2.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	enterprise.adns.backend.earth.
+3.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	defiant.adns.backend.earth.
+3.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	voyager.adns.backend.earth.
+3.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	enterprise.adns.backend.earth.
+4.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	defiant.adns.backend.earth.
+4.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	voyager.adns.backend.earth.
+4.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	enterprise.adns.backend.earth.
+5.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	defiant.adns.backend.earth.
+5.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	voyager.adns.backend.earth.
+5.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	enterprise.adns.backend.earth.
+6.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	defiant.adns.backend.earth.
+6.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	voyager.adns.backend.earth.
+6.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	enterprise.adns.backend.earth.
+7.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	defiant.adns.backend.earth.
+7.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	voyager.adns.backend.earth.
+7.c.4.d.5.0.a.2.ip6.arpa.	0	IN	NS	enterprise.adns.backend.earth.
 0.8.5.d.5.0.a.2.ip6.arpa.	0	IN	NS	ns3.powerdns.de.
 0.8.5.d.5.0.a.2.ip6.arpa.	0	IN	NS	ns4.powerdns.de.
 0.8.5.d.5.0.a.2.ip6.arpa.	0	IN	DS	54159 13 2 1abbcdb527e7c1b8ef5f97802517d08898a7685558b992dd2c1022b013e0604f
@@ -133346,6 +133366,8 @@ a.b.5.3.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	donna.ns.cloudflare.com.
 a.b.5.3.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	yisroel.ns.cloudflare.com.
 6.3.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	coco.bunny.net.
 6.3.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	kiki.bunny.net.
+e.2.b.3.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns1.onmobie.com.
+e.2.b.3.1.0.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	ns2.onmobie.com.
 0.c.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	cruz.ns.cloudflare.com.
 0.c.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	kevin.ns.cloudflare.com.
 1.c.8.9.6.0.a.2.ip6.arpa.	0	IN	NS	cruz.ns.cloudflare.com.
@@ -137634,6 +137656,10 @@ b.0.0.b.2.c.4.5.7.0.a.2.ip6.arpa.	0	IN	NS	d.layer.is.
 0.4.7.5.7.0.a.2.ip6.arpa.	0	IN	NS	rdns2.belcloud.net.
 1.4.7.5.7.0.a.2.ip6.arpa.	0	IN	NS	rdns1.belcloud.net.
 1.4.7.5.7.0.a.2.ip6.arpa.	0	IN	NS	rdns2.belcloud.net.
+2.4.7.5.7.0.a.2.ip6.arpa.	0	IN	NS	rdns1.belcloud.net.
+2.4.7.5.7.0.a.2.ip6.arpa.	0	IN	NS	rdns2.belcloud.net.
+3.4.7.5.7.0.a.2.ip6.arpa.	0	IN	NS	rdns1.belcloud.net.
+3.4.7.5.7.0.a.2.ip6.arpa.	0	IN	NS	rdns2.belcloud.net.
 0.c.8.5.7.0.a.2.ip6.arpa.	0	IN	NS	ns1-auth.pamico-czech.cz.
 0.c.8.5.7.0.a.2.ip6.arpa.	0	IN	NS	ns2-auth.pamico-czech.cz.
 1.c.8.5.7.0.a.2.ip6.arpa.	0	IN	NS	ns1-auth.pamico-czech.cz.
@@ -142716,8 +142742,6 @@ d.0.5.4.8.2.a.0.a.2.ip6.arpa.	0	IN	NS	brianna.ns.cloudflare.com.
 0.1.0.0.0.0.d.2.a.0.a.2.ip6.arpa.	0	IN	NS	ns2.watchsouqom.com.
 1.0.0.0.1.0.d.2.a.0.a.2.ip6.arpa.	0	IN	NS	ns1.budxpenses.com.
 1.0.0.0.1.0.d.2.a.0.a.2.ip6.arpa.	0	IN	NS	ns2.budxpenses.com.
-1.0.0.0.4.0.d.2.a.0.a.2.ip6.arpa.	0	IN	NS	ns1.hexinvent.com.
-1.0.0.0.4.0.d.2.a.0.a.2.ip6.arpa.	0	IN	NS	ns2.hexinvent.com.
 f.0.0.0.4.0.d.2.a.0.a.2.ip6.arpa.	0	IN	NS	ns20.digicertdns.com.
 f.0.0.0.4.0.d.2.a.0.a.2.ip6.arpa.	0	IN	NS	ns22.digicertdns.com.
 8.7.0.0.4.0.d.2.a.0.a.2.ip6.arpa.	0	IN	NS	ns1.philanthriom.com.
@@ -142858,6 +142882,8 @@ c.4.c.f.7.0.d.2.a.0.a.2.ip6.arpa.	0	IN	NS	ns15.digicertdns.net.
 5.c.7.3.a.0.a.2.ip6.arpa.	0	IN	NS	ns2.ipv4center.com.
 6.c.7.3.a.0.a.2.ip6.arpa.	0	IN	NS	ns1.ipv4center.com.
 6.c.7.3.a.0.a.2.ip6.arpa.	0	IN	NS	ns2.ipv4center.com.
+7.c.7.3.a.0.a.2.ip6.arpa.	0	IN	NS	ns1.ipv4center.com.
+7.c.7.3.a.0.a.2.ip6.arpa.	0	IN	NS	ns2.ipv4center.com.
 0.0.8.3.a.0.a.2.ip6.arpa.	0	IN	NS	javon.ns.cloudflare.com.
 0.0.8.3.a.0.a.2.ip6.arpa.	0	IN	NS	davina.ns.cloudflare.com.
 1.0.8.3.a.0.a.2.ip6.arpa.	0	IN	NS	ns0.dualstackdns.com.
@@ -155640,6 +155666,10 @@ e.0.0.8.0.0.a.d.d.0.a.2.ip6.arpa.	0	IN	NS	dns3.vm.plesk-server.com.
 7.4.b.d.d.0.a.2.ip6.arpa.	0	IN	NS	ns.tcservis.cz.
 7.4.b.d.d.0.a.2.ip6.arpa.	0	IN	NS	ns2.tcservis.cz.
 7.4.b.d.d.0.a.2.ip6.arpa.	0	IN	DS	19587 13 2 958cd20b216474c7bc21884ea79114b8a435c1b19ddc704fc54eedbc8df1fe8f
+0.c.d.d.d.0.a.2.ip6.arpa.	0	IN	NS	rdns1.belcloud.net.
+0.c.d.d.d.0.a.2.ip6.arpa.	0	IN	NS	rdns2.belcloud.net.
+1.c.d.d.d.0.a.2.ip6.arpa.	0	IN	NS	rdns1.belcloud.net.
+1.c.d.d.d.0.a.2.ip6.arpa.	0	IN	NS	rdns2.belcloud.net.
 0.8.e.d.d.0.a.2.ip6.arpa.	0	IN	NS	ns1.xtom.de.
 0.8.e.d.d.0.a.2.ip6.arpa.	0	IN	NS	ns2.xtom.de.
 1.8.e.d.d.0.a.2.ip6.arpa.	0	IN	NS	ns1.xtom.de.
